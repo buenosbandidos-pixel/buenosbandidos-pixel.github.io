@@ -20,9 +20,10 @@
     .svc{border:1px solid rgba(198,165,116,.35);border-radius:var(--radius);padding:clamp(20px,3vw,28px)}
     .svc h3{font-family:var(--serif);font-size:1.5rem;font-weight:500;margin:0 0 .5rem;color:var(--fg)}
     .svc p{margin:0;color:var(--muted);line-height:1.6}
-    .reel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start;gap:clamp(20px,3vw,32px);margin-top:var(--space-xs)}
+    .reel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));align-items:start;gap:clamp(20px,3vw,32px);margin-top:var(--space-xs)}
     .reel .frame{position:relative;padding-top:56.25%;background:#000;border-radius:var(--radius);overflow:hidden}
     .reel .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .reel .frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
     .reel .frame.v{padding-top:177.78%;max-width:300px;margin:0 auto}
     .reel.wide{grid-column:1/-1}
     .reel.wide .frame{max-width:860px;margin:0 auto;padding-top:0;aspect-ratio:16/9}
@@ -149,6 +150,14 @@
         <div class="reel">
           <div class="frame v"><iframe src="https://player.vimeo.com/video/1249382587?h=d79522969e&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" title="De residuo a metanol" loading="lazy"></iframe></div>
           <div class="cap">Reciclaje químico · anuncio con IA</div>
+        </div>
+        <div class="reel">
+          <div class="frame v"><video controls playsinline preload="none" poster="../assets/video/estudio/oliver_twist.jpg" title="Oliver Twist · Ryhmäteatteri"><source src="../assets/video/estudio/oliver_twist.mp4" type="video/mp4"/></video></div>
+          <div class="cap">Ryhmäteatteri · Oliver Twist, anuncio spec con IA</div>
+        </div>
+        <div class="reel wide">
+          <div class="frame"><video controls playsinline preload="none" poster="../assets/video/estudio/gestoria_compulsa.jpg" title="Gestoría Compulsa"><source src="../assets/video/estudio/gestoria_compulsa.mp4" type="video/mp4"/></video></div>
+          <div class="cap">Gestoría Compulsa · anuncio spec con IA (marca ficticia)</div>
         </div>
       </div>
     </div>
