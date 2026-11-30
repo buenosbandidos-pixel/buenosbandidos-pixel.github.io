@@ -646,5 +646,9 @@ a.project-title:hover{color:var(--accent)}
 @media(max-width:480px){
   .site-header{padding:18px 0}
   .brand-text{display:none}
-  nav{gap:12px}
+  .site-header .container{flex-wrap:wrap; row-gap:14px}
+  .brand{flex-shrink:0}
+  nav{width:100%; justify-content:space-between; gap:0}
+  nav a.lang{padding-left:12px}
+  .footer .smallnav{flex-wrap:wrap; row-gap:8px}
 }
