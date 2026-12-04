@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Estudio · Videos and campaigns with a filmmaker's craft</title>
+  <script data-goatcounter="https://buenosbandidos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <meta name="description" content="Explainer videos, ads and complete social media campaigns, with the script, image and sound of cinema, made by feature film producers. Studio in Barcelona."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Buenos Bandidos · Estudio"/>
+  <meta property="og:description" content="Videos and social media campaigns with a filmmaker's craft: script, image and sound from feature film producers. Studio in Barcelona."/>
+  <meta property="og:image" content="https://buenosbandidos.com/assets/img/estudio/og_estudio.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+  <style>
+    .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(20px,3vw,32px);margin-top:var(--space-xs)}
+    .svc{border:1px solid rgba(198,165,116,.35);border-radius:var(--radius);padding:clamp(20px,3vw,28px)}
+    .svc h3{font-family:var(--serif);font-size:1.5rem;font-weight:500;margin:0 0 .5rem;color:var(--fg)}
+    .svc p{margin:0;color:var(--muted);line-height:1.6}
+    .reel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));align-items:start;gap:clamp(20px,3vw,32px);margin-top:var(--space-xs)}
+    .reel .frame{position:relative;padding-top:56.25%;background:#000;border-radius:var(--radius);overflow:hidden}
+    .reel .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .reel .frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+    .reel .frame.v{padding-top:177.78%;max-width:300px;margin:0 auto}
+    .reel.wide{grid-column:1/-1}
+    .reel.wide .frame{max-width:860px;margin:0 auto;padding-top:0;aspect-ratio:16/9}
+    .reel.wide.compact .frame,.reel.wide.compact .cap{max-width:620px}
+    .reel.wide .cap{max-width:860px;margin-left:auto;margin-right:auto}
+    .reel .cap{margin-top:.6rem;color:var(--muted);font-size:.95rem}
+    .steps{counter-reset:s;list-style:none;padding:0;margin:var(--space-xs) 0 0;display:grid;gap:1.1rem}
+    .steps li{counter-increment:s;display:grid;grid-template-columns:2.2rem 1fr;align-items:baseline;color:var(--fg);line-height:1.6}
+    .steps li::before{content:counter(s);font-family:var(--serif);font-size:1.6rem;color:var(--accent)}
+    .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(20px,3vw,32px);margin-top:var(--space-xs)}
+    .team .name{font-family:var(--serif);font-size:1.5rem;color:var(--fg)}
+    .team .role{color:var(--accent);font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;margin:.2rem 0 .6rem}
+    .team p{color:var(--muted);margin:0;line-height:1.6}
+    .cta{display:inline-block;margin-top:var(--space-xs);padding:.9rem 1.6rem;border:1px solid var(--accent);color:var(--accent);text-decoration:none;border-radius:var(--radius);letter-spacing:.04em}
+    .cta:hover{background:var(--accent);color:var(--bg)}
+    .cred{color:var(--accent);letter-spacing:.04em;font-size:.95rem;margin-top:1.2rem}
+    .ph{border:1px dashed rgba(198,165,116,.45);border-radius:var(--radius);color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+    .ph-wide{aspect-ratio:16/9}
+    .ph-frame{aspect-ratio:4/3}
+    .how-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(16px,2.5vw,28px);margin:var(--space-xs) 0}
+    .howimg{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--radius);display:block;background:#111}
+    .script{aspect-ratio:3/4;background:#f3efe6;color:#1a1a1a;border-radius:var(--radius);padding:clamp(16px,2.4vw,26px);font-family:'Courier New',Courier,monospace;font-size:.86rem;line-height:1.55;overflow:hidden}
+    .script .sh{font-weight:700;margin-bottom:.8rem;letter-spacing:.04em}
+    .script p{margin:0 0 .8rem;color:#1a1a1a}
+    .hero-v{position:relative;overflow:hidden;min-height:min(80vh,760px);display:flex;align-items:center}
+    .hero-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+    .hero-v::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,9,.6) 0%,rgba(10,10,9,.8) 70%,var(--bg) 100%);z-index:1}
+    .hero-v .container{position:relative;z-index:2}
+    @media (prefers-reduced-motion:reduce){.hero-v video{display:none}}
+    .showreel{width:100%;display:block;border-radius:var(--radius);background:#000;aspect-ratio:16/9}
+    .case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:clamp(16px,2.5vw,28px);margin:var(--space-xs) 0}
+    .case-grid video{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--radius);display:block;background:#111}
+    .script.news{background:#ece6d8}
+    .script.news .hl{font-family:var(--serif);font-size:1.35rem;line-height:1.3;margin:.4rem 0 1rem}
+    @media (max-width:640px){
+      .site-header nav a:not([href="#contacto"]):not(.lang){display:none}
+      .site-header .container{flex-wrap:nowrap} .site-header nav{width:auto}
+      .hero-v{min-height:min(88svh,760px)}
+      .reel-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+      .reel{flex:0 0 74%;scroll-snap-align:center}
+      .reel.wide{flex-basis:90%}
+      .reel .frame.v{max-width:none}
+      .case-grid{grid-template-columns:1fr 1fr;gap:12px}
+      .case-grid .script{font-size:.7rem;padding:12px;line-height:1.45}
+      .script.news .hl{font-size:1rem;margin:.2rem 0 .6rem}
+      .case-grid .cap{font-size:.8rem}
+      .how-grid{grid-template-columns:1fr 1fr;gap:12px}
+      .how-grid>div:first-child{grid-column:1/-1}
+      .how-grid .script{aspect-ratio:auto}
+    }
+    main .section{padding:clamp(44px,5.5vw,80px) 0}
+    .hero-v h1 em,.final-h em{font-style:italic;color:var(--accent)}
+    .case-grid+.svc-grid{margin-bottom:var(--space-xs)}
+    .ia-note{margin-top:var(--space-xs);color:var(--muted);border-top:1px solid rgba(198,165,116,.25);padding-top:1rem;max-width:var(--narrow)}
+    .ia-note b{color:var(--fg);font-weight:500}
+    img.avatar{object-fit:cover;object-position:50% 40%;filter:grayscale(1)}
+    .avatar{width:120px;height:120px;border-radius:50%;border:1px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.4rem;margin-bottom:.8rem}
+    .hero-v.final{min-height:min(70vh,620px)}
+    .hero-v.final .container{width:100%}
+    .final-h{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,5vw,3.6rem);line-height:1.15;margin:.4rem 0 1.6rem;color:var(--fg)}
+    .cta-solid{background:var(--accent);color:var(--bg)}
+    .cta-solid:hover{background:transparent;color:var(--accent)}
+    .camp{display:grid;gap:clamp(24px,4vw,48px);margin-top:var(--space-xs)}
+    .camp-vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);max-width:900px}
+    .cal{max-width:900px}
+    .camp video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--radius);display:block;background:#000}
+    .cal{display:grid;gap:12px}
+    .wk{display:grid;grid-template-columns:5.5rem 1fr 1fr;gap:12px;align-items:start;padding:14px 0;border-top:1px solid rgba(198,165,116,.25)}
+    .wk .n{font-family:var(--serif);font-size:1.4rem;color:var(--accent)}
+    .wk .h{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+    .wk p{margin:0;color:var(--fg);line-height:1.5;font-size:.95rem}
+    .cal .metr{color:var(--muted);font-size:.9rem;margin-top:.4rem}
+    @media (max-width:640px){.camp-vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}.camp-vids>div{flex:0 0 72%;scroll-snap-align:center}.wk{grid-template-columns:4rem 1fr}.wk .pd{grid-column:2}}
+    .draft-note{position:fixed;bottom:0;left:0;right:0;z-index:999;font-size:12px!important;background:#3a2a10;color:#f0d9a8;font:14px/1.5 var(--sans);padding:10px 16px;text-align:center}
+  </style>
+</head>
+<body><a id="top"></a>
+
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="Buenos Bandidos home">
+      <img class="brand-mark" src="assets/img/logo.svg" alt="Buenos Bandidos logo"/>
+      <span class="brand-text">Buenos Bandidos</span>
+    </a>
+    <nav>
+      <a href="#trabajos">Samples</a>
+      <a href="#caso">How it's made</a>
+      <a href="#servicios">Services</a>
+      <a href="#contacto">Contact</a>
+      <a class="lang" href="es/estudio.html" lang="es">ES</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="contact-intro hero-v reveal">
+    <video autoplay muted loop playsinline preload="auto" poster="assets/video/estudio/hero.jpg" aria-hidden="true"><source src="assets/video/estudio/hero.mp4" type="video/mp4"/></video>
+    <div class="container narrow">
+      <div class="kicker">Estudio</div>
+      <h1>Videos and campaigns<br/><em>with a filmmaker's craft.</em></h1>
+      <p>The script, image and sound of cinema for your brand, made by feature film producers, and social media campaigns built from start to finish by a marketing specialist. And when it suits the project, AI as one more tool.</p>
+      <p class="cred">Two feature films · Prime Video and Apple TV · Seventeen years leading Ryhmäteatteri · Studio in Barcelona</p>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <video class="showreel" controls playsinline preload="none" poster="assets/video/estudio/showreel.jpg"><source src="assets/video/estudio/showreel.mp4" type="video/mp4"/></video>
+      <div class="cap" style="margin-top:.6rem;color:var(--muted)">Showreel · 27 seconds</div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="trabajos">
+    <div class="container">
+      <h2 class="heading-md">Muestras de trabajo</h2>
+      <div class="reel-grid">
+        <div class="reel">
+          <div class="frame v"><video controls playsinline preload="none" poster="assets/video/estudio/oliver_twist.jpg" title="Oliver Twist · Ryhmäteatteri"><source src="assets/video/estudio/oliver_twist.mp4" type="video/mp4"/></video></div>
+          <div class="cap">Ryhmäteatteri · Oliver Twist, spec ad made with AI</div>
+        </div>
+        <div class="reel">
+          <div class="frame v"><video controls playsinline preload="none" poster="assets/video/estudio/onix_grill_house.jpg" title="Ónix Grill House"><source src="assets/video/estudio/onix_grill_house.mp4" type="video/mp4"/></video></div>
+          <div class="cap">Ónix Grill House · spec reel made with AI (fictional restaurant)</div>
+        </div>
+        <div class="reel">
+          <div class="frame v"><iframe src="https://player.vimeo.com/video/1249313187?h=c718b93b78&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" title="SansOx: residuos de medicamentos en el agua" loading="lazy"></iframe></div>
+          <div class="cap">SansOx · explainer video made with AI</div>
+        </div>
+        <div class="reel">
+          <div class="frame v"><iframe src="https://player.vimeo.com/video/1249314008?h=3b93d9c02a&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" title="SansOx: OxTube Zaragoza" loading="lazy"></iframe></div>
+          <div class="cap">SansOx · OxTube Zaragoza, ad made with AI</div>
+        </div>
+        <div class="reel">
+          <div class="frame v"><iframe src="https://player.vimeo.com/video/1249382587?h=d79522969e&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" title="De residuo a metanol" loading="lazy"></iframe></div>
+          <div class="cap">Chemical recycling · ad made with AI</div>
+        </div>
+        <div class="reel wide compact">
+          <div class="frame"><video controls playsinline preload="none" poster="assets/video/estudio/gestoria_compulsa.jpg" title="Gestoría Compulsa"><source src="assets/video/estudio/gestoria_compulsa.mp4" type="video/mp4"/></video></div>
+          <div class="cap">Gestoría Compulsa · spec ad made with AI (fictional brand)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="campana">
+    <div class="container">
+      <div class="kicker">Social media advertising</div>
+      <h2 class="heading-md">A complete campaign, not a single video.</h2>
+      <p style="color:var(--muted);max-width:var(--narrow)">Example campaign (spec), planned by Karen, for a boutique hotel in Gràcia: three vertical videos, a month of posts and ads, and a monthly report.</p>
+      <div class="camp">
+        <div class="camp-vids">
+          <div><video controls playsinline preload="none" poster="assets/video/estudio/campana_1.jpg"><source src="assets/video/estudio/campana_1.mp4" type="video/mp4"/></video><div class="cap">“Morning”</div></div>
+          <div><video controls playsinline preload="none" poster="assets/video/estudio/campana_2.jpg"><source src="assets/video/estudio/campana_2.mp4" type="video/mp4"/></video><div class="cap">“The room”</div></div>
+          <div><video controls playsinline preload="none" poster="assets/video/estudio/campana_3.jpg"><source src="assets/video/estudio/campana_3.mp4" type="video/mp4"/></video><div class="cap">“Night”</div></div>
+        </div>
+        <div class="cal">
+          <div class="wk"><div class="n">Wk 1</div><div><div class="h">Social</div><p>“Morning” video and breakfast carousel</p></div><div class="pd"><div class="h">Ads</div><p>Test with two audiences</p></div></div>
+          <div class="wk"><div class="n">Wk 2</div><div><div class="h">Social</div><p>“The room” video and a photo of the room</p></div><div class="pd"><div class="h">Ads</div><p>Follow the audience that works best</p></div></div>
+          <div class="wk"><div class="n">Wk 3</div><div><div class="h">Social</div><p>“Night” video and a courtyard story</p></div><div class="pd"><div class="h">Ads</div><p>Retarget people who already visited the site</p></div></div>
+          <div class="wk"><div class="n">Wk 4</div><div><div class="h">Social</div><p>A guest review and a recap</p></div><div class="pd"><div class="h">Ads</div><p>Budget goes to the best video</p></div></div>
+          <p class="metr">Every month, a one-page report: clicks to booking, cost per click and direct bookings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="caso">
+    <div class="container">
+      <div class="kicker">How it's made</div>
+      <h2 class="heading-md">One news story. The same day, an ad.</h2>
+      <p style="color:var(--muted);max-width:var(--narrow)">We read a news story about chemical recycling and turned it into a 20-second ad in Spanish.</p>
+      <div class="case-grid">
+        <div><div class="script news"><div class="sh">NEWS</div><p class="hl">A plant in Tarragona will turn up to 400,000 tonnes of waste a year into methanol.</p><p>Press · 2025</p></div><div class="cap">1 · News story</div></div>
+        <div><div class="script"><div class="sh">SCRIPT · 7–11 s</div><p><b>Image.</b> Waste falls between the blades of the shredder. Slow motion, dust in the light.</p><p><b>Voice.</b> “…starts here.”</p></div><div class="cap">2 · Script</div></div>
+        <div><img class="howimg" src="assets/img/estudio/caso_imagen.jpg" alt="Starting image: blades of an industrial shredder" loading="lazy"/><div class="cap">3 · Starting image</div></div>
+        <div><video autoplay muted loop playsinline preload="metadata" poster="assets/img/estudio/caso_imagen.jpg" aria-label="Finished shot: the shredder in motion"><source src="assets/video/estudio/caso_video.mp4" type="video/mp4"/></video><div class="cap">4 · Finished shot</div></div>
+      </div>
+      <a class="cta" href="#trabajos" style="margin:0 0 var(--space-xs)">Watch the ad</a>
+      <div class="svc-grid">
+        <div class="svc"><h3>Script and structure</h3><p>Every video starts with a story: who speaks, what changes and what the viewer remembers.</p></div>
+        <div class="svc"><h3>Consistent characters</h3><p>The same character, the same face and the same clothes from shot to shot.</p></div>
+        <div class="svc"><h3>Voices in several languages</h3><p>Versions in Spanish, Finnish and other languages from the same piece.</p></div>
+        <div class="svc"><h3>Cinema sound and color</h3><p>Music, effects, mixing and grading to film post-production standards.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="servicios">
+    <div class="container">
+      <h2 class="heading-md">Services</h2>
+      <div class="svc-grid">
+        <div class="svc">
+          <h3>Explainer videos</h3>
+          <p>A character explains a product or a difficult technology in one or two minutes. For industrial, technical and innovation companies.</p>
+        </div>
+        <div class="svc">
+          <h3>Ads and spots</h3>
+          <p>Pieces of 15 to 30 seconds for social media and the web, with script, image, voice and music. In several languages from the same piece.</p>
+        </div>
+        <div class="svc">
+          <h3>Social media advertising</h3>
+          <p>The whole social media campaign: strategy, videos and posts, publishing, paid ads and results every month. For hotels, restaurants, wineries and local brands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <h2 class="heading-md">How we work</h2>
+      <ol class="steps">
+        <li><span>A 15-minute call: what needs to be told, to whom and where it will be published.</span></li>
+        <li><span>An idea, proposal and quote within 48 hours.</span></li>
+        <li><span>Script, production and post-production.</span></li>
+        <li><span>Delivery with two rounds of revisions included.</span></li>
+      </ol>
+      <p class="ia-note"><b>AI with judgment.</b> It is an addition, not the heart of the work. We never clone voices or faces without consent, and rights are clear for the client.</p>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container">
+      <h2 class="heading-md">Who we are</h2>
+      <div class="team">
+        <div>
+          <img class="avatar" src="assets/img/estudio/juha_avatar.jpg" alt="Juha Kukkonen"/>
+          <div class="name">Juha Kukkonen</div>
+          <div class="role">Producer</div>
+          <p>Film and theatre producer. Seventeen years leading Ryhmäteatteri, one of the best-known theatre companies in Helsinki. Produces film in Barcelona.</p>
+        </div>
+        <div>
+          <img class="avatar" src="assets/img/estudio/karen_avatar.jpg" alt="Karen Ramírez"/>
+          <div class="name">Karen Ramírez</div>
+          <div class="role">Strategy and social media campaigns</div>
+          <p>Builds social media campaigns from start to finish: strategy, posting calendar, videos, paid ads and monthly results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero-v final reveal" id="contacto">
+    <video autoplay muted loop playsinline preload="none" poster="assets/video/estudio/hero.jpg" aria-hidden="true"><source src="assets/video/estudio/hero.mp4" type="video/mp4"/></video>
+    <div class="container">
+      <div class="kicker">Contact</div>
+      <h2 class="final-h">Tell us about your product.<br/><em>Within 48 hours we send you an idea.</em></h2>
+      <a class="cta cta-solid" href="mailto:info@buenosbandidos.com?subject=Estudio">Write to us</a>
+      <p style="color:var(--muted);margin-top:1rem;font-size:.95rem">Prefer to ask first? La Bandida answers in the chat, bottom right.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>Barcelona</div>
+      <div class="smallnav"><a href="es/aviso-legal.html">Legal notice</a> · <a href="es/privacidad.html">Privacy</a></div>
+      <div>&copy; 2026 Buenos Bandidos Producción, S.L.</div>
+    </div>
+  </footer>
+
+</main>
+
+<div class="back-to-top-wrap"><a class="back-to-top" href="#top">Back to top</a></div>
+
+<script>
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }});
+}, {threshold: 0.12});
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+const header = document.querySelector('.site-header');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 60);
+}, {passive: true});
+</script>
+<script src="assets/js/clac.js" data-endpoint="https://bb-clac-chat.bb-clac-chat.workers.dev" defer></script>
+</body>
+</html>
