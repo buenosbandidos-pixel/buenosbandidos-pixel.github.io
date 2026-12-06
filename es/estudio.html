@@ -13,7 +13,7 @@
   <meta property="og:url" content="https://buenosbandidos.com/es/estudio.html"/>
   <meta property="og:locale" content="es_ES"/>
   <meta property="og:locale:alternate" content="en_US"/>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://buenosbandidos.com/#estudio", "name": "Buenos Bandidos · Estudio", "description": "Estudio de vídeo y publicidad en redes sociales en Barcelona.", "url": "https://buenosbandidos.com/es/estudio.html", "image": "https://buenosbandidos.com/assets/img/estudio/og_estudio.jpg", "email": "info@buenosbandidos.com", "areaServed": "Barcelona, España", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES"}, "parentOrganization": {"@type": "Organization", "name": "Buenos Bandidos Producción, S.L.", "url": "https://buenosbandidos.com/"}, "knowsAbout": ["video production", "social media advertising", "explainer videos", "social media campaigns"]}, {"@type": "VideoObject", "name": "Buenos Bandidos Estudio · Showreel", "description": "Estudio de vídeo y publicidad en redes sociales en Barcelona.", "thumbnailUrl": "https://buenosbandidos.com/assets/video/estudio/showreel.jpg", "uploadDate": "2026-12-04", "duration": "PT27S", "contentUrl": "https://buenosbandidos.com/assets/video/estudio/showreel.mp4"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://buenosbandidos.com/#estudio", "name": "Buenos Bandidos · Estudio", "description": "Estudio de vídeo y publicidad en redes sociales en Barcelona.", "url": "https://buenosbandidos.com/es/estudio.html", "image": "https://buenosbandidos.com/assets/img/estudio/og_estudio.jpg", "email": "info@buenosbandidos.com", "areaServed": "Barcelona, España", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES"}, "sameAs": ["https://www.instagram.com/estudiobuenosbandidos/"], "parentOrganization": {"@type": "Organization", "name": "Buenos Bandidos Producción, S.L.", "url": "https://buenosbandidos.com/"}, "knowsAbout": ["video production", "social media advertising", "explainer videos", "social media campaigns"]}, {"@type": "VideoObject", "name": "Buenos Bandidos Estudio · Showreel", "description": "Estudio de vídeo y publicidad en redes sociales en Barcelona.", "thumbnailUrl": "https://buenosbandidos.com/assets/video/estudio/showreel.jpg", "uploadDate": "2026-12-04T12:00:00+01:00", "duration": "PT27S", "contentUrl": "https://buenosbandidos.com/assets/video/estudio/showreel.mp4"}]}</script>
   <meta property="og:type" content="website"/>
   <meta property="og:title" content="Buenos Bandidos · Estudio"/>
   <meta property="og:description" content="Estudio de vídeo y publicidad en redes en Barcelona, con oficio de cine: guion, imagen y sonido de productores de largometrajes."/>
@@ -24,6 +24,7 @@
   <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml"/>
   <link rel="stylesheet" href="../assets/css/styles.css"/>
   <style>
+    :root{--muted:#c2bbaf}
     .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(20px,3vw,32px);margin-top:var(--space-xs)}
     .svc{border:1px solid rgba(198,165,116,.35);border-radius:var(--radius);padding:clamp(20px,3vw,28px)}
     .svc h3{font-family:var(--serif);font-size:1.5rem;font-weight:500;margin:0 0 .5rem;color:var(--fg)}
@@ -33,11 +34,17 @@
     .reel .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
     .reel .frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
     .reel .frame.v{padding-top:177.78%;max-width:300px;margin:0 auto}
-    @media (min-width:900px){.reel-grid{grid-template-columns:repeat(3,1fr)}.reel.wide{order:99}}
+    @media (min-width:900px){.reel-grid{grid-template-columns:repeat(3,1fr);align-items:center}.reel.wide{order:98;grid-column:span 2}.reel.last{order:99}.reel-grid .reel.wide.compact .frame,.reel-grid .reel.wide.compact .cap{max-width:none}}
     .vpost{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#000 center/cover no-repeat;cursor:pointer;display:block}
     .vpost::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f0ece4' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/60% no-repeat;border:1px solid rgba(240,236,228,.6);transition:transform .2s}
+    .vwrap{position:relative}
+    .reel .frame .vwrap{position:absolute;inset:0}
+    .vplay{position:absolute;inset:0;border:0;padding:0;background:transparent;cursor:pointer;z-index:2}
+    .vplay::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f0ece4' d='M9 6.5v11l9-5.5z'/%3E%3C/svg%3E") center/60% no-repeat;border:1px solid rgba(240,236,228,.6);transition:transform .2s}
+    .vplay:hover::after,.vplay:focus-visible::after{transform:scale(1.08)}
     .vpost:hover::after,.vpost:focus-visible::after{transform:scale(1.08)}
     .reel.wide{grid-column:1/-1}
+    @media (min-width:900px){.reel-grid .reel.wide{grid-column:span 2}}
     .reel.wide .frame{max-width:860px;margin:0 auto;padding-top:0;aspect-ratio:16/9}
     .reel.wide.compact .frame,.reel.wide.compact .cap{max-width:620px}
     .reel.wide .cap{max-width:860px;margin-left:auto;margin-right:auto}
@@ -62,7 +69,8 @@
     .script p{margin:0 0 .8rem;color:#1a1a1a}
     .hero-v{position:relative;overflow:hidden;min-height:min(80vh,760px);display:flex;align-items:center}
     .hero-v video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
-    .hero-v::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,9,.6) 0%,rgba(10,10,9,.8) 70%,var(--bg) 100%);z-index:1}
+    .hero-v::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,9,.42) 0%,rgba(10,10,9,.72) 70%,var(--bg) 100%);z-index:1}
+    .hero-v h1,.hero-v p{text-shadow:0 1px 18px rgba(0,0,0,.55)}
     .hero-v .container{position:relative;z-index:2}
     @media (prefers-reduced-motion:reduce){.hero-v video{display:none}}
     .showreel{width:100%;display:block;border-radius:var(--radius);background:#000;aspect-ratio:16/9}
@@ -133,12 +141,12 @@
 
 <main>
 
-  <section class="contact-intro hero-v reveal">
+  <section class="contact-intro hero-v">
     <video autoplay muted loop playsinline preload="auto" poster="../assets/video/estudio/hero.jpg" aria-hidden="true"><source src="../assets/video/estudio/hero.mp4" type="video/mp4"/></video>
     <div class="container narrow">
       <div class="kicker">Estudio</div>
       <h1>Vídeos y campañas<br/><em>con oficio de cine.</em></h1>
-      <p>Guion, imagen y sonido de cine para tu marca, hechos por productores de largometrajes, y campañas en redes construidas de principio a fin por una especialista en marketing. Y cuando conviene, la IA como una herramienta más.</p>
+      <p>Guion, imagen y sonido de cine para tu marca, hechos por productores de largometrajes, y campañas en redes construidas de principio a fin por una especialista en marketing. Decidimos con criterio de cine qué se rueda y qué se genera con IA.</p>
       <p class="cred">Dos largometrajes · Prime Video y Apple TV · Dieciséis años al frente de Ryhmäteatteri · Estudio en Barcelona</p>
       <a class="cta cta-solid" href="#contacto" style="margin-top:var(--space-xs)">Pedir una idea</a>
     </div>
@@ -183,7 +191,7 @@
           <div class="frame v"><button class="vpost" type="button" data-src="https://player.vimeo.com/video/1249382587?h=d79522969e&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" data-title="De residuo a metanol" aria-label="Reproducir: De residuo a metanol" style="background-image:url(../assets/video/estudio/reciclaje_metanol.jpg)"></button></div>
           <div class="cap">Reciclaje químico · anuncio con IA</div>
         </div>
-        <div class="reel">
+        <div class="reel last">
           <div class="frame v"><video controls playsinline preload="none" poster="../assets/video/estudio/oliver_twist.jpg" title="Oliver Twist · Ryhmäteatteri"><source src="../assets/video/estudio/oliver_twist.mp4" type="video/mp4"/><track kind="subtitles" src="../assets/video/estudio/oliver_twist.es.vtt" srclang="es" label="Español" default/><track kind="subtitles" src="../assets/video/estudio/oliver_twist.en.vtt" srclang="en" label="English"/></video></div>
           <div class="cap">Ryhmäteatteri (teatro de Helsinki) · Oliver Twist, anuncio spec</div>
         </div>
@@ -265,7 +273,7 @@
         <li><span>Guion, producción y postproducción.</span></li>
         <li><span>Entrega con dos rondas de correcciones incluidas.</span></li>
       </ol>
-      <p class="ia-note"><b>IA con criterio.</b> Es un añadido, no el fondo del trabajo. No clonamos voces ni caras sin consentimiento y los derechos quedan claros para el cliente.</p>
+      <p class="ia-note"><b>IA con criterio.</b> En cada plano decidimos primero qué se rueda, qué se genera y qué se compone, y solo después elegimos la herramienta. Revisamos cada plano antes de entregarlo. No clonamos voces ni caras sin consentimiento y los derechos quedan claros para el cliente.</p>
     </div>
   </section>
 
@@ -301,7 +309,7 @@
 
   <footer class="footer">
     <div class="container footer-grid">
-      <div>Barcelona</div>
+      <div>Barcelona · <a href="https://www.instagram.com/estudiobuenosbandidos/" rel="me noopener" target="_blank">Instagram</a></div>
       <div class="smallnav"><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></div>
       <div>&copy; 2026 Buenos Bandidos Producción, S.L.</div>
     </div>
@@ -324,6 +332,9 @@ window.addEventListener('scroll', () => {
 <script>
 document.querySelectorAll('.vpost').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=b.dataset.src+'&autoplay=1';f.allow='autoplay; fullscreen; picture-in-picture';f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');f.title=b.dataset.title;b.replaceWith(f);});});
 </script>
-<script src="../assets/js/clac.js" data-endpoint="https://bb-clac-chat.bb-clac-chat.workers.dev" defer></script>
+<script>
+document.querySelectorAll('video[controls]').forEach(function(v){v.controls=false;var w=document.createElement('div');w.className='vwrap';v.parentNode.insertBefore(w,v);w.appendChild(v);var b=document.createElement('button');b.type='button';b.className='vplay';b.setAttribute('aria-label','Reproducir: '+(v.title||'vídeo'));w.appendChild(b);b.addEventListener('click',function(){b.remove();v.controls=true;v.play();});});
+</script>
+<script src="../assets/js/clac.js" data-endpoint="https://bb-clac-chat.bb-clac-chat.workers.dev" data-pop-delay="30000" defer></script>
 </body>
 </html>
