@@ -169,6 +169,16 @@
     @media (max-width:760px){.giro-grid{grid-template-columns:1fr}}
     .contact-intro.hero-v video{filter:brightness(.55) saturate(.9)}
     .contact-intro.hero-v::after{background:linear-gradient(180deg,rgba(10,10,9,.55) 0%,rgba(10,10,9,.78) 70%,var(--bg) 100%)}
+    /* sommittelukorjaukset 11.12. */
+    h2.heading-md + p{margin-top:.9rem}
+    .kicker{color:#FF6A52}
+    .giro-grid .reel{border:1px solid rgba(245,241,232,.16);border-radius:calc(var(--radius) + 6px);padding:clamp(18px,2.4vw,26px);background:rgba(245,241,232,.03)}
+    .giro-grid .giro-line{font-family:var(--serif);font-style:italic;font-size:1.15rem;line-height:1.35;color:rgba(245,241,232,.88);margin:.9rem 0 0}
+    #caso .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px}
+    #caso .svc{border:0;padding:0 0 0 16px;border-left:2px solid var(--accent);border-radius:0}
+    #servicios .svc{display:flex;flex-direction:column}
+    @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
+    .reel-grid .reel.last{grid-column:auto}
   </style>
 </head>
 <body><a id="top"></a>
@@ -194,7 +204,7 @@
 <main>
 
   <section class="contact-intro hero-v">
-    <video autoplay muted loop playsinline preload="auto" poster="../assets/video/estudio/hero_2026b.jpg" aria-hidden="true"><source src="../assets/video/estudio/hero_2026b.mp4" type="video/mp4"/></video>
+    <video autoplay muted loop playsinline preload="auto" poster="../assets/video/estudio/hero_giro.jpg" aria-hidden="true"><source src="../assets/video/estudio/hero_giro.mp4" type="video/mp4"/></video>
     <div class="container narrow">
       <div class="kicker">Estudio · Anuncios y vídeos de cine para marcas</div>
       <h1>Vídeos y campañas<br/><em>con oficio de cine.</em></h1>
@@ -253,14 +263,6 @@
         <div class="reel">
           <div class="card-k">Cliente · Vídeo explicativo</div><h3 class="card-t">SansOx</h3><div class="card-s">Tecnología del agua</div>
           <div class="frame v"><button class="vpost" type="button" data-src="https://player.vimeo.com/video/1249313187?h=c718b93b78&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" data-title="SansOx: residuos de medicamentos en el agua" aria-label="Reproducir: SansOx: residuos de medicamentos en el agua" style="background-image:url(../assets/video/estudio/sansox_explicativo.jpg)"></button></div>
-        </div>
-        <div class="reel">
-          <div class="card-k">Cliente · Anuncio</div><h3 class="card-t">SansOx</h3><div class="card-s">OxTube · Zaragoza</div>
-          <div class="frame v"><button class="vpost" type="button" data-src="https://player.vimeo.com/video/1249314008?h=3b93d9c02a&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" data-title="SansOx: OxTube Zaragoza" aria-label="Reproducir: SansOx: OxTube Zaragoza" style="background-image:url(../assets/video/estudio/sansox_oxtube.jpg)"></button></div>
-        </div>
-        <div class="reel">
-          <div class="card-k">Cliente · Reel antes y después</div><h3 class="card-t">Quetzalin</h3><div class="card-s">Arquitectura de paisaje</div>
-          <div class="frame v"><video controls playsinline preload="none" poster="../assets/video/estudio/quetzalin_reel.jpg" title="Quetzalin · reel"><source src="../assets/video/estudio/quetzalin_reel.mp4" type="video/mp4"/></video></div>
         </div>
         <div class="reel last">
           <div class="card-k">Cliente · Anuncio</div><h3 class="card-t">Ryhmäteatteri</h3><div class="card-s">Oliver Twist · Teatro, Helsinki</div>
