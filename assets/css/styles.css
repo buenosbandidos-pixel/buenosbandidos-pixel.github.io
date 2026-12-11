@@ -652,3 +652,96 @@ a.project-title:hover{color:var(--accent)}
   nav a.lang{padding-left:12px}
   .footer .smallnav{flex-wrap:wrap; row-gap:8px}
 }
+
+/* ─── project slate: image cards (draft 12/2026) ─── */
+.slate-group{
+  font-family:var(--sans, inherit);
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin:clamp(40px,6vw,72px) 0 20px;
+  padding-bottom:12px;
+  border-bottom:1px solid rgba(240,236,228,.08);
+}
+.slate-group:first-child{margin-top:0}
+.slate{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0,1fr));
+  gap:clamp(32px,4vw,56px) clamp(24px,3vw,40px);
+}
+.slate-media{
+  display:block;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border-radius:var(--radius, 2px);
+  background:#141311;
+}
+.slate-media img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .8s cubic-bezier(.2,.7,.2,1), opacity .3s;
+}
+a.slate-media:hover img{transform:scale(1.035)}
+.slate-media--type{
+  display:flex;align-items:flex-end;
+  padding:clamp(18px,2.4vw,28px);
+  background:
+    radial-gradient(120% 90% at 85% 0%, rgba(201,169,110,.14), transparent 60%),
+    linear-gradient(160deg, #1a1916 0%, #0e0d0c 100%);
+  border:1px solid rgba(240,236,228,.06);
+}
+.slate-type{
+  font-family:var(--serif);
+  font-style:italic;
+  font-size:clamp(20px,2.2vw,28px);
+  line-height:1.2;
+  color:rgba(240,236,228,.6);
+}
+.slate-body{padding-top:18px}
+.slate-kicker{
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px;
+  font-size:12px;letter-spacing:.06em;color:var(--muted);
+  margin-bottom:10px;
+}
+.pill{
+  display:inline-block;
+  font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  padding:4px 9px;border-radius:999px;
+  border:1px solid rgba(240,236,228,.18);color:var(--fg);
+}
+.pill--done{border-color:var(--accent, #c9a96e);color:var(--accent, #c9a96e)}
+.slate-title{
+  display:block;
+  font-family:var(--serif);
+  font-size:clamp(26px,2.6vw,34px);
+  font-weight:400;
+  color:var(--fg);
+  line-height:1.15;
+  margin-bottom:10px;
+  transition:color .3s;
+}
+a.slate-title:hover{color:var(--accent)}
+.slate-title .wt{opacity:.6;font-size:.7em}
+.slate-log{color:rgba(240,236,228,.78);font-size:15px;line-height:1.65;margin:0 0 8px}
+.slate-extra{color:var(--muted);font-size:13px;line-height:1.6;margin:0}
+@media(max-width:768px){
+  .slate{grid-template-columns:1fr}
+}
+
+/* ─── hero actions (draft 12/2026) ─── */
+.hero-actions{display:flex;gap:22px;justify-content:center;align-items:center;margin-top:18px;flex-wrap:wrap}
+.btn-play{
+  display:inline-flex;align-items:center;gap:12px;
+  padding:13px 26px;
+  background:var(--accent, #c9a96e);color:#0a0a09;
+  text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+  border-radius:999px;transition:background .3s, transform .3s;
+}
+.btn-play:hover{background:#dcc08a;transform:translateY(-1px)}
+.btn-play svg{width:12px;height:12px;fill:currentColor}
+.link-quiet{color:rgba(240,236,228,.75);text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid rgba(240,236,228,.3);padding-bottom:3px}
+.link-quiet:hover{color:var(--fg);border-color:var(--fg)}
