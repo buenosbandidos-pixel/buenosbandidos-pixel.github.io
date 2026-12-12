@@ -1018,3 +1018,4 @@ a.os-card-m:hover video{transform:scale(1.04)}
 .project-hero .hero-cap{position:absolute;right:clamp(16px,4vw,48px);bottom:16px;z-index:2;font-size:11px;letter-spacing:.04em;color:rgba(240,236,228,.6)}
 .os-proj .project-hero::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(10,10,9,.85) 0%,rgba(10,10,9,.35) 38%,transparent 62%),linear-gradient(180deg,rgba(10,10,9,.5) 0%,transparent 18%)}
 .os-proj .project-hero-content{position:relative;z-index:2}
+.os-strip .os-strip-word{animation-duration:120s}
