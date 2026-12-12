@@ -22,9 +22,9 @@
   <meta property="og:image:height" content="630"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <link rel="icon" href="assets/img/estudio/bb_estudio_mark.svg" type="image/svg+xml"/>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261212z"/>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261213e"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600&amp;display=swap"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap"/>
   <style>
     :root{--muted:#c2bbaf}
     .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(20px,3vw,32px);margin-top:var(--space-xs)}
@@ -183,8 +183,9 @@
     @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
     .reel-grid .reel.last{grid-column:auto}
   </style>
+  <link rel="stylesheet" href="assets/css/estudio_os.css?v=1"/>
 </head>
-<body><a id="top"></a>
+<body class="os-page est-os"><a id="top"></a>
 
 
 <header class="site-header">
@@ -206,15 +207,18 @@
 
 <main>
 
-  <section class="contact-intro hero-v">
+  <section class="contact-intro hero-v est-hero">
     <video autoplay muted loop playsinline preload="auto" poster="assets/video/estudio/hero_giro.jpg?v=2" aria-hidden="true"><source src="assets/video/estudio/hero_giro.mp4?v=2" type="video/mp4"/></video>
     <div class="container narrow">
       <div class="kicker">Studio · Cinematic ads &amp; social films for brands</div>
       <h1>Videos and campaigns<br/><em>with a filmmaker's craft.</em></h1>
       <p>The script, image and sound of cinema for your brand, made by feature film producers, and social media campaigns built from start to finish by a marketing specialist.</p>
-      <a class="cta cta-solid" href="#contacto" style="margin-top:var(--space-xs)">Ask for an idea</a>
+      <a class="os-btn est-btn" href="#contacto"><span class="os-btn-dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2l7 4-7 4z"/></svg></span>Ask for an idea</a>
     </div>
+    <div class="os-clock est-clock" aria-hidden="true"><span class="os-clock-dot"></span>BARCELONA <i>//</i> <b class="os-time">--:--:--</b></div>
   </section>
+
+  <section class="est-brand" aria-hidden="true"><div class="est-word"><span>Buenos Bandidos</span><em>Estudio</em></div></section>
 
   <section class="section reveal">
     <div class="container">
@@ -225,8 +229,8 @@
 
   <section class="section reveal" id="giro">
     <div class="container">
-      <div class="kicker">Ads with a twist</div>
-      <h2 class="heading-md">A short story. An ending nobody sees coming.</h2>
+      <div class="os-bar os-bar--sec"><span>01</span><span>// Ads with a twist</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">A short story. <em>An ending nobody sees coming.</em></h2>
       <p style="color:var(--muted);max-width:var(--narrow)">Two sample ads for fictional brands. Characters, dialogue and a twist at the end: that is how a brand stays in people's heads.</p>
       <div class="giro-grid">
         <div class="reel">
@@ -247,7 +251,8 @@
 
   <section class="section reveal" id="trabajos">
     <div class="container">
-      <h2 class="heading-md">Work samples</h2>
+      <div class="os-bar os-bar--sec"><span>02</span><span>// Work samples</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">Work <em>samples</em></h2>
       <div class="reel-grid">
         <div class="reel">
           <div class="card-k">Reel</div><h3 class="card-t">Ónix Grill House</h3><div class="card-s">Restaurant</div>
@@ -280,8 +285,8 @@
   <section class="section reveal" id="quetzalin">
     <div class="container q-case">
       <div>
-        <div class="kicker">Website</div>
-        <h2 class="heading-md">A website for Quetzalin.</h2>
+        <div class="os-bar os-bar--sec"><span>03</span><span>// Website</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">A website for <em>Quetzalin.</em></h2>
         <p style="color:var(--muted);max-width:var(--narrow)">Quetzalin designs and installs gardens in Mexico. We built her a simple website with photos of real projects, before and after, and a direct WhatsApp button.</p>
         <a class="cta" href="#contacto" style="margin-top:var(--space-xs)">Need a website? Ask for an idea</a>
       </div>
@@ -291,8 +296,8 @@
 
   <section class="section reveal" id="caso">
     <div class="container">
-      <div class="kicker">How it's made</div>
-      <h2 class="heading-md">One news story. The same day, an ad.</h2>
+      <div class="os-bar os-bar--sec"><span>04</span><span>// How it's made</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">One news story. <em>The same day, an ad.</em></h2>
       <p style="color:var(--muted);max-width:var(--narrow)">We read a news story about chemical recycling and turned it into a 20-second ad in Spanish.</p>
       <div class="case-grid">
         <div><div class="script news"><div class="sh">NEWS</div><p class="hl">A plant in Tarragona will turn up to 400,000 tonnes of waste a year into methanol.</p><p>Press · 2025</p></div><div class="cap">1 · News story</div></div>
@@ -312,7 +317,8 @@
 
   <section class="section reveal" id="servicios">
     <div class="container">
-      <h2 class="heading-md">Services</h2>
+      <div class="os-bar os-bar--sec"><span>05</span><span>// Services</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h"><em>Services</em></h2>
       <div class="svc-grid">
         <div class="svc">
           <h3>Social media advertising</h3>
@@ -337,7 +343,8 @@
 
   <section class="section reveal">
     <div class="container">
-      <h2 class="heading-md">How we work</h2>
+      <div class="os-bar os-bar--sec"><span>06</span><span>// How we work</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">How we <em>work</em></h2>
       <ol class="steps">
         <li><span>A 15-minute call: what needs to be told, to whom and where it will be published.</span></li>
         <li><span>An idea, proposal and quote within 48 hours.</span></li>
@@ -350,7 +357,8 @@
 
   <section class="section reveal">
     <div class="container">
-      <h2 class="heading-md">Who we are</h2>
+      <div class="os-bar os-bar--sec"><span>07</span><span>// Who we are</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">Who we <em>are</em></h2>
       <div class="team">
         <div>
           <img class="avatar" src="assets/img/estudio/juha_avatar.jpg" alt="Juha Kukkonen"/>
@@ -373,19 +381,25 @@
     <div class="container">
       <div class="kicker">Contact</div>
       <h2 class="final-h">Tell us about your product.<br/><em>Within 48 hours we send you an idea.</em></h2>
-      <a class="cta cta-solid" href="mailto:info@buenosbandidos.com?subject=Estudio">Write to us</a>
+      <a class="os-btn est-btn" href="mailto:info@buenosbandidos.com?subject=Estudio"><span class="os-btn-dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2l7 4-7 4z"/></svg></span>Write to us</a>
       <a class="cta cta-ig" href="https://www.instagram.com/estudiobuenosbandidos/" target="_blank" rel="noopener" style="margin-left:.6rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align:-3px;margin-right:.45rem"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
       <a class="cta cta-ig" href="https://wa.me/34634091789?text=Hi%2C%20I%27d%20like%20an%20idea%20for%20my%20brand" target="_blank" rel="noopener" style="margin-left:.6rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align:-3px;margin-right:.45rem"><path d="M3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2 2.9 2.6 5.5 5.6 6l1.2-1.4-1.9-1-.9.8c-1.1-.5-2-1.4-2.5-2.5l.8-.9-1-1.9z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
       <p style="color:var(--muted);margin-top:1rem;font-size:.95rem">Prefer to ask first? La Bandida answers in the chat, bottom right.</p>
     </div>
   </section>
 
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div>Barcelona · <a href="https://www.instagram.com/estudiobuenosbandidos/" rel="me noopener" target="_blank">Instagram</a></div>
-      <div class="smallnav"><a href="es/aviso-legal.html">Legal notice</a> · <a href="es/privacidad.html">Privacy</a></div>
-      <div>&copy; 2026 Buenos Bandidos Producción, S.L.</div>
+  <section class="os-strip est-strip" aria-hidden="true"><div class="os-strip-word"><span>&Oacute;nix Grill House &middot; Lummin Face &middot; Axtral &middot; Casa Lumbre &middot; SansOx &middot; Ryhm&auml;teatteri &middot; Quetzalin &middot; </span><span>&Oacute;nix Grill House &middot; Lummin Face &middot; Axtral &middot; Casa Lumbre &middot; SansOx &middot; Ryhm&auml;teatteri &middot; Quetzalin &middot; </span></div></section>
+
+  <footer class="footer os-foot">
+    <div class="container">
+      <div class="os-foot-g">
+        <div><div class="os-foot-h">Navigate</div><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="industry.html">Industry</a><a href="estudio.html">Estudio</a><a href="contact.html">Contact</a></div>
+        <div><div class="os-foot-h">Contact</div><a href="mailto:info@buenosbandidos.com">info@buenosbandidos.com</a><a href="tel:+34634091789">+34 634 091 789</a><a href="https://www.instagram.com/estudiobuenosbandidos/" rel="me noopener" target="_blank">Instagram</a><span>Barcelona, Spain</span></div>
+        <div><div class="os-foot-h">Legal</div><a href="es/aviso-legal.html">Legal notice</a><a href="es/privacidad.html">Privacy</a></div>
+      </div>
     </div>
+    <div class="os-foot-word est-foot-word" aria-hidden="true"><span>Bandidos</span><em>Estudio</em></div>
+    <div class="container os-foot-b"><span>&copy; 2026 Buenos Bandidos Producci&oacute;n, S.L.</span><span>Barcelona</span></div>
   </footer>
 
 </main>
@@ -408,6 +422,7 @@ document.querySelectorAll('.vpost').forEach(function(b){b.addEventListener('clic
 <script>
 document.querySelectorAll('video[controls]').forEach(function(v){v.controls=false;var w=document.createElement('div');w.className='vwrap';v.parentNode.insertBefore(w,v);w.appendChild(v);var b=document.createElement('button');b.type='button';b.className='vplay';b.setAttribute('aria-label','Play: '+(v.title||'video'));w.appendChild(b);b.addEventListener('click',function(){b.remove();v.controls=true;v.play();});});
 </script>
+<script>/* osClock */(function(){function t(){var s=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour12:false});document.querySelectorAll('.os-time').forEach(function(e){e.textContent=s})}t();setInterval(t,1000)})();</script>
 <script src="assets/js/clac.js" data-endpoint="https://bb-clac-chat.bb-clac-chat.workers.dev" data-pop-delay="30000" defer></script>
 </body>
 </html>
