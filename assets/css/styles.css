@@ -965,3 +965,15 @@ a.os-card-m:hover video{transform:scale(1.04)}
 .laurel-t span{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(240,236,228,.6)}
 .laurel-t b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:17px;letter-spacing:.02em;margin:3px 0}
 @media (max-width:640px){.laurels{gap:14px 10px}.laurel img{height:64px}.laurel-t{max-width:112px}.laurel-t b{font-size:14px}}
+/* industry page */
+.os-ind-text{max-width:720px;margin:0 auto}
+.os-ind-text p{font-size:17px;line-height:1.8;color:rgba(240,236,228,.85);margin:0 0 18px}
+.os-open{margin:clamp(40px,6vh,64px) auto 0;max-width:1000px}
+.os-open>.os-kick{text-align:center;margin-bottom:18px}
+.os-open-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.os-open-b{border:1px solid rgba(127,146,255,.25);border-radius:10px;padding:22px 20px 26px;background:rgba(35,64,232,.06)}
+.os-open-b span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--cobalt-hi)}
+.os-open-b p{margin:12px 0 0;font-family:var(--display);text-transform:uppercase;font-size:clamp(18px,1.7vw,24px);line-height:1.1;color:#fff}
+.os-person figcaption p+p{margin-top:12px}
+@media (max-width:760px){.os-open-g{grid-template-columns:1fr}}
+.os-plain h2.os-h{font-size:clamp(48px,8vw,132px);line-height:.92;margin:0 0 clamp(32px,6vh,64px)}
