@@ -183,7 +183,7 @@
     @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
     .reel-grid .reel.last{grid-column:auto}
   </style>
-  <link rel="stylesheet" href="assets/css/estudio_os.css?v=22"/>
+  <link rel="stylesheet" href="assets/css/estudio_os.css?v=23"/>
 </head>
 <body class="os-page est-os"><a id="top"></a>
 
@@ -464,7 +464,7 @@ if(d.event==='ready')reg(f);
 if(d.event==='ended'){if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();if(f.__vpost){f.replaceWith(f.__vpost)}else{f.contentWindow.postMessage(JSON.stringify({method:'unload'}),'https://player.vimeo.com')}}});
 document.querySelectorAll('iframe[src*="player.vimeo.com"]').forEach(function(f){if(f.src.indexOf('api=1')<0)f.src+=(f.src.indexOf('?')<0?'?':'&')+'api=1'})})();</script>
 <script>/* samplesMarquee: continuous smooth loop; holds while hovered, touched or a video is playing */(function(){var g=document.querySelector('#trabajos .reel-grid');if(!g)return;
-var tr=g.querySelector('.reel-track');function speed(){var r=tr.querySelectorAll('.reel');if(r.length<7)return;var w=r[6].offsetLeft-r[0].offsetLeft;tr.style.animationDuration=(w/120).toFixed(2)+'s'}speed();window.addEventListener('resize',speed);
+var tr=g.querySelector('.reel-track');tr.style.animation='none';var x=0,ppf=2,setW=0,dts=[],lastT=0;function measure(){var r=tr.querySelectorAll('.reel');setW=r.length>6?r[6].offsetLeft-r[0].offsetLeft:0}measure();window.addEventListener('resize',measure);function frame(t){if(lastT&&dts.length<30){dts.push(t-lastT);if(dts.length===30){var a=dts.slice().sort(function(p,q){return p-q})[15];ppf=a<11?1:2}}lastT=t;if(!g.classList.contains('is-held')&&!document.hidden&&setW){x-=ppf;if(x<=-setW)x+=setW;tr.style.transform='translate3d('+x+'px,0,0)'}requestAnimationFrame(frame)}if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))requestAnimationFrame(frame);
 function upd(){var p=[].some.call(g.querySelectorAll('video'),function(v){return !v.paused&&!v.muted})||!!g.querySelector('iframe')||window.osPaused;g.classList.toggle('is-held',p||g._touch)}
 g.addEventListener('play',upd,true);g.addEventListener('pause',upd,true);g.addEventListener('ended',upd,true);g.addEventListener('click',function(){setTimeout(upd,300)});
 g.addEventListener('touchstart',function(){g._touch=true;upd();clearTimeout(g._t);g._t=setTimeout(function(){g._touch=false;upd()},6000)},{passive:true});

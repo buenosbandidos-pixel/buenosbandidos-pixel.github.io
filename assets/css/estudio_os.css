@@ -148,3 +148,5 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 .est-os #trabajos .reel-track video,.est-os #trabajos .reel-track .frame{transform:none!important}
 /* Gemini 13.12.: text judder from sub-pixel font snapping in a moving layer → let the layer move as one bitmap */
 .est-os #trabajos .reel-track{filter:blur(0);-webkit-font-smoothing:antialiased;transform-style:preserve-3d}
+/* motion driven by JS: whole pixels per frame (Gemini 13.12.) */
+.est-os #trabajos .reel-track{animation:none!important}
