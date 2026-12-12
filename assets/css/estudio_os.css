@@ -117,3 +117,7 @@ body.est-os .clac-fab::after{content:"Ask La Bandida";position:absolute;right:76
 html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 @media (max-width:760px){body.est-os .clac-fab::after{display:none}}
 @media (prefers-reduced-motion:reduce){body.est-os .clac-fab{animation:none}}
+/* moving ad strip at the bottom, like the homepage */
+.est-strip-row{margin-top:clamp(20px,3vh,32px)}
+.est-strip-row video{height:clamp(200px,24vw,320px)!important;aspect-ratio:4/5!important;object-fit:cover;border-radius:0!important;display:block}
+.est-strip-row>div{animation-duration:60s!important}
