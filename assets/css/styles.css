@@ -936,3 +936,20 @@ a.os-card-m:hover video{transform:scale(1.04)}
 .os-cta{padding:clamp(56px,9vh,110px) 0 clamp(72px,12vh,140px);text-align:center}
 .os-cta .os-h{margin-bottom:18px}
 .os-cta-l{font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:rgba(240,236,228,.6);margin:0 0 8px}
+/* industry / contact / legal in the new style */
+.os-plain h2{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;font-size:clamp(26px,3vw,40px);line-height:1;color:#fff;margin:48px 0 16px}
+.os-plain h2:first-child{margin-top:0}
+.os-plain .industry-intro p,.os-plain .contact-intro p{font-size:17px;line-height:1.75;color:rgba(240,236,228,.8)}
+.os-plain .btn-profile{border-color:var(--cobalt-hi)!important;color:#fff!important;background:var(--cobalt);border-radius:999px;font-family:var(--mono)}
+.os-plain .founder-name{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(22px,2.4vw,32px);letter-spacing:.01em;color:#fff}
+.os-plain .founder-role,.os-plain .contact-label{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt-hi)}
+.os-plain .contact-link{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(22px,2.6vw,36px);color:#fff;letter-spacing:.01em}
+.os-plain .contact-link:hover{color:var(--cobalt-hi)}
+.os-plain .contact-text{font-family:var(--display);text-transform:uppercase;font-size:clamp(22px,2.6vw,36px);color:#fff}
+.os-plain .contact-grid{border-top:1px solid rgba(127,146,255,.22);border-bottom:1px solid rgba(127,146,255,.22);padding:28px 0}
+.os-plain ul li::marker{color:var(--cobalt-hi)}
+.os-plain .hr{background:rgba(127,146,255,.18)}
+.os-plain .contact-link,.os-plain .contact-text{font-size:clamp(18px,1.9vw,26px);white-space:nowrap}
+.os-plain .founder-role{font-style:normal}
+@media (max-width:640px){.os-plain .contact-link,.os-plain .contact-text{white-space:normal}}
+.os-plain .legal h2{font-family:var(--display);text-transform:uppercase;font-size:clamp(20px,2vw,26px);letter-spacing:.01em;color:#fff;margin:2.4rem 0 .6rem}
