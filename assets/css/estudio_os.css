@@ -86,3 +86,20 @@
 .est-os .card-k{color:var(--blue-hi)}
 .est-os .case-dl dt{color:var(--blue-hi)}
 .est-os .ia-note b{color:var(--blue-hi)}
+/* fewer boxes (Juha 13.12.: "taas niitä laatikoita") */
+.est-os .showreel{outline:0!important;border-radius:0!important}
+.est-os .case-grid .script,.est-os .case-grid .script.news{background:none!important;color:#F5F1E8!important;border-radius:0!important;border-top:2px solid var(--blue-hi);padding:16px 0 0!important;aspect-ratio:auto!important;font-family:var(--mono)!important}
+.est-os .case-grid .script p{color:rgba(245,241,232,.85)!important}
+.est-os .case-grid .script .sh{color:var(--blue-hi)}
+.est-os .script.news .hl{font-family:var(--display)!important;text-transform:uppercase;font-size:clamp(22px,2vw,30px)!important;line-height:1.05!important;color:#fff!important}
+.est-os .case-grid video,.est-os .howimg{border-radius:0!important}
+.est-os .giro-grid .frame,.est-os #trabajos .reel .frame,.est-os #quetzalin .reel .frame{border-radius:0!important}
+.est-os .cta{border:0!important;padding:.4rem 0!important;border-bottom:2px solid var(--red)!important;border-radius:0!important}
+.est-os .cta:hover{background:none!important;color:var(--red-hi)!important}
+/* work samples as one sliding film strip instead of a 3x2 grid */
+.est-os #trabajos .reel-grid{display:flex!important;gap:clamp(14px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;margin-right:calc(-1*clamp(16px,6vw,96px));scrollbar-width:thin;scrollbar-color:var(--blue) transparent}
+.est-os #trabajos .reel{flex:0 0 clamp(220px,22vw,300px);scroll-snap-align:start;order:0!important;grid-column:auto!important}
+.est-os #trabajos .reel .frame.v{max-width:none!important}
+.est-os #trabajos .reel>.card-k,.est-os #trabajos .reel>.card-t,.est-os #trabajos .reel>.card-s{order:2}
+.est-os #trabajos .reel>.frame{order:1;margin-bottom:12px}
+.est-os #trabajos .reel{display:flex!important;flex-direction:column}
