@@ -183,7 +183,7 @@
     @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
     .reel-grid .reel.last{grid-column:auto}
   </style>
-  <link rel="stylesheet" href="assets/css/estudio_os.css?v=15"/>
+  <link rel="stylesheet" href="assets/css/estudio_os.css?v=16"/>
 </head>
 <body class="os-page est-os"><a id="top"></a>
 
@@ -232,7 +232,7 @@
     <div class="container">
       <div class="os-bar os-bar--sec"><span>01</span><span>// Work samples</span><span class="os-bar-r">Estudio</span></div>
       <h2 class="heading-md est-h">Work <em>samples</em></h2>
-      <div class="reel-grid">
+      <div class="reel-grid"><div class="reel-track">
         <div class="reel">
           <div class="card-k">Reel</div><h3 class="card-t">Ónix Grill House</h3><div class="card-s">Restaurant</div>
           <div class="frame v"><video data-preview="assets/video/estudio/preview/onix_grill_house.mp4?v=1" controls playsinline preload="none" poster="assets/video/estudio/onix_grill_house.jpg?v=2" title="Ónix Grill House"><source src="assets/video/estudio/onix_grill_house.mp4?v=2" type="video/mp4"/></video></div>
@@ -281,6 +281,7 @@
           <div class="card-k">Client · Ad</div><h3 class="card-t">Ryhmäteatteri</h3><div class="card-s">Oliver Twist · Theatre, Helsinki</div>
           <div class="frame v"><video data-preview="assets/video/estudio/preview/oliver_twist.mp4?v=1" controls playsinline preload="none" poster="assets/video/estudio/oliver_twist.jpg?v=2" title="Oliver Twist · Ryhmäteatteri"><source src="assets/video/estudio/oliver_twist.mp4?v=2" type="video/mp4"/><track kind="subtitles" src="assets/video/estudio/oliver_twist.en.vtt" srclang="en" label="English" default/><track kind="subtitles" src="assets/video/estudio/oliver_twist.es.vtt" srclang="es" label="Español"/></video></div>
         </div>
+      </div>
       </div>
     </div>
   </section>
@@ -463,15 +464,10 @@ var f=[].filter.call(document.querySelectorAll('iframe[src*="player.vimeo.com"]'
 if(d.event==='ready')reg(f);
 if(d.event==='ended'){if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();if(f.__vpost){f.replaceWith(f.__vpost)}else{f.contentWindow.postMessage(JSON.stringify({method:'unload'}),'https://player.vimeo.com')}}});
 document.querySelectorAll('iframe[src*="player.vimeo.com"]').forEach(function(f){if(f.src.indexOf('api=1')<0)f.src+=(f.src.indexOf('?')<0?'?':'&')+'api=1'})})();</script>
-<script>/* samplesCarousel: endless loop, always forward */(function(){var g=document.querySelector('#trabajos .reel-grid');if(!g)return;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var hold=false;function step(){var r=g.querySelector('.reel');return r?r.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||16):300}
-function setW(){var c=g.querySelector('.reel-clone'),f=g.querySelector('.reel');return c&&f?c.offsetLeft-f.offsetLeft:0}
-function wrap(){var w=setW();if(w&&g.scrollLeft>=w-2){g.style.scrollBehavior='auto';g.scrollLeft-=w;g.offsetHeight;g.style.scrollBehavior=''}}
-g.addEventListener('scroll',function(){clearTimeout(g._w);g._w=setTimeout(wrap,120)},{passive:true});
-g.addEventListener('mouseenter',function(){hold=true});g.addEventListener('mouseleave',function(){hold=false});
-g.addEventListener('touchstart',function(){hold=true;clearTimeout(g._t);g._t=setTimeout(function(){hold=false},6000)},{passive:true});
-g.addEventListener('focusin',function(){hold=true});g.addEventListener('focusout',function(){hold=false});
-function playing(){return [].some.call(g.querySelectorAll('video'),function(v){return !v.paused&&!v.muted})||g.querySelector('iframe')}
-setInterval(function(){if(hold||document.hidden||playing()||window.osPaused)return;g.scrollBy({left:step(),behavior:'smooth'})},2600)})();</script>
+<script>/* samplesMarquee: continuous smooth loop; holds while hovered, touched or a video is playing */(function(){var g=document.querySelector('#trabajos .reel-grid');if(!g)return;
+function upd(){var p=[].some.call(g.querySelectorAll('video'),function(v){return !v.paused&&!v.muted})||!!g.querySelector('iframe')||window.osPaused;g.classList.toggle('is-held',p||g._touch)}
+g.addEventListener('play',upd,true);g.addEventListener('pause',upd,true);g.addEventListener('ended',upd,true);g.addEventListener('click',function(){setTimeout(upd,300)});
+g.addEventListener('touchstart',function(){g._touch=true;upd();clearTimeout(g._t);g._t=setTimeout(function(){g._touch=false;upd()},6000)},{passive:true});
+setInterval(upd,1000)})();</script>
 </body>
 </html>
