@@ -145,5 +145,4 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 .est-os #trabajos .reel .frame{transition:none!important}
 .est-os #trabajos .reel .frame:hover{transform:translateZ(0)!important}
 /* smooth motion: moving strip shows posters; hovering a card pauses the strip and plays that card's preview */
-.est-os #trabajos .reel-grid.is-hover .reel-track{animation-play-state:paused}
 .est-os #trabajos .reel-track video,.est-os #trabajos .reel-track .frame{transform:none!important}
