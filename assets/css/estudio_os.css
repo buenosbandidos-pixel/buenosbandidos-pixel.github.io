@@ -133,20 +133,15 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 .est-os #trabajos .vpost::after{z-index:2;left:auto!important;top:auto!important;right:12px;bottom:12px;margin:0!important;width:44px!important;height:44px!important;background-size:18px!important}
 .est-os #trabajos .reel-grid{scroll-behavior:smooth;scrollbar-width:none}
 .est-os #trabajos .reel-grid::-webkit-scrollbar{display:none}
-/* work samples: continuous marquee (no step jumps) */
-.est-os #trabajos .reel-grid{display:block!important;overflow:hidden!important;scroll-snap-type:none!important}
-.est-os #trabajos .reel-track{display:flex;gap:clamp(14px,1.6vw,24px);width:max-content;animation:estMarq 20s linear infinite}
+/* work samples: same technique as the smooth bottom strip – compositor CSS animation, no moving text */
+.est-os #trabajos .reel-grid{display:block!important;overflow:hidden!important;scroll-snap-type:none!important;margin-right:0!important}
+.est-os #trabajos .reel-track{display:flex;gap:16px;padding-right:16px;width:max-content;animation:estMarq 40s linear infinite}
+@keyframes estMarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .est-os #trabajos .reel-grid.is-held .reel-track{animation-play-state:paused}
-@keyframes estMarq{from{transform:translate3d(0,0,0)}to{transform:translate3d(calc(-50% - clamp(14px,1.6vw,24px)/2),0,0)}}
+.est-os #trabajos .reel{position:relative;flex:0 0 clamp(220px,22vw,300px)!important}
+.est-os #trabajos .reel>.card-k,.est-os #trabajos .reel>.card-t,.est-os #trabajos .reel>.card-s{position:absolute;left:14px;right:14px;z-index:3;pointer-events:none;opacity:0;transition:opacity .25s}
+.est-os #trabajos .reel>.card-k{top:14px}.est-os #trabajos .reel>.card-t{top:32px;font-size:clamp(24px,2.4vw,34px)!important;text-shadow:0 2px 14px rgba(0,0,0,.7)}.est-os #trabajos .reel>.card-s{top:auto;bottom:-4px;display:none}
+.est-os #trabajos .reel:hover>.card-k,.est-os #trabajos .reel:hover>.card-t{opacity:1}
+.est-os #trabajos .reel>.frame{margin-bottom:0!important}
+@media (hover:none){.est-os #trabajos .reel>.card-t{opacity:1;top:auto;bottom:64px}}
 @media (prefers-reduced-motion:reduce){.est-os #trabajos .reel-track{animation:none}.est-os #trabajos .reel-grid{overflow-x:auto!important}}
-/* smoother: own GPU layer for the moving track and its videos */
-.est-os #trabajos .reel-track{will-change:transform;backface-visibility:hidden}
-.est-os #trabajos .reel-track video,.est-os #trabajos .reel-track .frame{transform:translateZ(0)}
-.est-os #trabajos .reel .frame{transition:none!important}
-.est-os #trabajos .reel .frame:hover{transform:translateZ(0)!important}
-/* smooth motion: moving strip shows posters; hovering a card pauses the strip and plays that card's preview */
-.est-os #trabajos .reel-track video,.est-os #trabajos .reel-track .frame{transform:none!important}
-/* Gemini 13.12.: text judder from sub-pixel font snapping in a moving layer → let the layer move as one bitmap */
-.est-os #trabajos .reel-track{filter:blur(0);-webkit-font-smoothing:antialiased;transform-style:preserve-3d}
-/* motion driven by JS: whole pixels per frame (Gemini 13.12.) */
-.est-os #trabajos .reel-track{animation:none!important}
