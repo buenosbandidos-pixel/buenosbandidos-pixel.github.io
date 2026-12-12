@@ -21,7 +21,7 @@
   <meta property="og:image:height" content="630"/>
   <meta name="twitter:card" content="summary_large_image"/>
 </head>
-<body><a id="top"></a>
+<body class="home-reel"><a id="top"></a>
 
 <header class="site-header">
   <div class="container">
@@ -39,93 +39,61 @@
   </div>
 </header>
 
-<main>
+<main class="reel-home">
 
-  <section class="hero" aria-label="Hero video">
-    <video autoplay muted loop playsinline poster="../assets/img/dq_hero_poster.jpg">
-      <source src="../assets/video/dq_hero_1080.webm" type="video/webm"/>
-      <source src="../assets/video/dq_hero_1080.mp4" type="video/mp4"/>
-      <img src="../assets/img/dq_hero_poster.jpg" alt="Don Quijote de Barcelona"/>
-    </video>
-    <div class="hero-caption">
-      <p class="tagline">Producción cinematográfica internacional — Barcelona</p>
-      <div class="hero-actions">
-        <a class="btn-play" href="don-quijote.html#trailer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Ver el tráiler</a>
-        <a class="link-quiet" href="projects.html">Ver proyectos</a>
-      </div>
+  <section class="reel" id="film-1" aria-label="Don Quijote de Barcelona">
+    <video class="reel-bg loop-in-view" muted loop playsinline autoplay preload="auto" poster="../assets/img/dq_hero_poster.jpg"><source src="../assets/video/dq_hero_1080.webm" type="video/webm"/><source src="../assets/video/dq_hero_1080.mp4" type="video/mp4"/></video>
+    <div class="reel-shade"></div>
+    <div class="reel-content">
+      <div class="reel-kicker">Largometraje &middot; Terminado &middot; 2026</div>
+      <h2 class="reel-title"><a href="don-quijote.html">Don Quijote<br/>de Barcelona</a></h2>
+      <p class="reel-line">Dos vagabundos, una amistad testaruda, las calles de Barcelona.</p>
+      <div class="hero-actions reel-actions"><a class="btn-play" href="don-quijote.html#trailer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Ver el tr&aacute;iler</a><a class="link-quiet" href="don-quijote.html">La pel&iacute;cula &rarr;</a></div>
     </div>
+    <div class="reel-count"><span>01</span> / 04</div>
+  </section>
+  <section class="reel" id="film-2" aria-label="Alma de Sant Pere">
+    <video class="reel-bg loop-in-view" muted loop playsinline preload="none" poster="../assets/img/alma_hero_poster.jpg"><source src="../assets/video/alma_hero_1080.webm" type="video/webm"/><source src="../assets/video/alma_hero_1080.mp4" type="video/mp4"/></video>
+    <div class="reel-shade"></div>
+    <div class="reel-content">
+      <div class="reel-kicker">Largometraje &middot; Prime Video y Apple TV</div>
+      <h2 class="reel-title"><a href="alma-de-sant-pere.html">Alma de<br/>Sant Pere</a></h2>
+      <p class="reel-line">Compr&oacute; un edificio viejo en Barcelona. Los inquilinos ven&iacute;an incluidos.</p>
+      <div class="hero-actions reel-actions"><a class="btn-play" href="alma-de-sant-pere.html#trailer"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg>Ver el tr&aacute;iler</a><a class="link-quiet" href="alma-de-sant-pere.html">La pel&iacute;cula &rarr;</a></div>
+    </div>
+    <div class="reel-count"><span>02</span> / 04</div>
+  </section>
+  <section class="reel" id="film-3" aria-label="The Tropic of Morality">
+    <img class="reel-bg reel-kb" src="../assets/img/tropic_harbour.jpg" alt="" loading="lazy"/>
+    <div class="reel-shade"></div>
+    <div class="reel-content">
+      <div class="reel-kicker">Serie dram&aacute;tica &middot; 6 &times; 60&prime; &middot; En desarrollo</div>
+      <h2 class="reel-title"><a href="the-tropic-of-morality.html">The Tropic<br/>of Morality</a></h2>
+      <p class="reel-line">Una detective de Montreal. El abogado de un c&aacute;rtel. Una hija perdida en M&eacute;xico.</p>
+      <div class="hero-actions reel-actions"><a class="link-quiet" href="the-tropic-of-morality.html">Descubrir la serie &rarr;</a></div>
+    </div>
+    <div class="reel-count"><span>03</span> / 04</div>
+  </section>
+  <section class="reel" id="film-4" aria-label="Buscando a mi hijo surfero">
+    <img class="reel-bg reel-kb" src="../assets/img/surfer_key.jpg" alt="" loading="lazy"/>
+    <div class="reel-shade"></div>
+    <div class="reel-content">
+      <div class="reel-kicker">Largometraje &middot; Comedia dram&aacute;tica &middot; En desarrollo</div>
+      <h2 class="reel-title"><a href="searching-for-my-surfer-son.html">Buscando a mi<br/>hijo surfero</a></h2>
+      <p class="reel-line">Emma nunca ha ido a ninguna parte. Ahora tiene que ir.</p>
+      <div class="hero-actions reel-actions"><a class="link-quiet" href="searching-for-my-surfer-son.html">Descubrir la pel&iacute;cula &rarr;</a></div>
+    </div>
+    <div class="reel-count"><span>04</span> / 04</div>
   </section>
 
-  <figure class="fullbleed fullbleed--cinematic reveal">
-    <img src="../assets/img/alley_wheelchair.jpg" alt="Alley scene with wheelchair"/>
-  </figure>
+  <nav class="reel-dots" aria-label="Pel&iacute;culas"><a href="#film-1" aria-label="1"></a><a href="#film-2" aria-label="2"></a><a href="#film-3" aria-label="3"></a><a href="#film-4" aria-label="4"></a></nav>
 
-  <section class="section reveal">
+  <section class="reel-end">
     <div class="container">
-      <h2 class="section-title">Proyectos seleccionados</h2>
-      <ul class="slate slate--home" aria-label="Selected projects">
-      <li class="slate-card">
-        <a class="slate-media" href="don-quijote.html"><video class="loop-in-view" muted loop playsinline preload="none" poster="../assets/img/dq_hero_poster.jpg"><source src="../assets/video/dq_hero_1080.webm" type="video/webm"/><source src="../assets/video/dq_hero_1080.mp4" type="video/mp4"/></video></a>
-        <div class="slate-body">
-          <div class="slate-kicker"><span class="pill pill--done">Terminado</span>Largometraje &middot; 114’ &middot; Drama &middot; 2026</div>
-          <a class="slate-title" href="don-quijote.html">Don Quijote de Barcelona</a>
-          <p class="slate-log">Dos vagabundos forjan una amistad improbable en las calles de Barcelona &mdash; sostenidos por una dignidad obstinada, el arte y los peque&ntilde;os rituales que mantienen viva a una persona.</p>
-          <p class="slate-extra">Estreno en cines en Finlandia 24 julio 2026. Estreno internacional pendiente. Proyecci&oacute;n privada disponible bajo petici&oacute;n.</p>
-        </div>
-      </li>
-      <li class="slate-card">
-        <a class="slate-media" href="alma-de-sant-pere.html"><video class="loop-in-view" muted loop playsinline preload="none" poster="../assets/img/alma_hero_poster.jpg"><source src="../assets/video/alma_hero_1080.webm" type="video/webm"/><source src="../assets/video/alma_hero_1080.mp4" type="video/mp4"/></video></a>
-        <div class="slate-body">
-          <div class="slate-kicker"><span class="pill pill--done">Terminado</span>Largometraje &middot; 96' &middot; Drama</div>
-          <a class="slate-title" href="alma-de-sant-pere.html">Alma de Sant Pere</a>
-          <p class="slate-log">Una joven emprendedora en Barcelona compra un viejo edificio para convertirlo en apartamentos de lujo &mdash; y descubre lo que cuesta la ambici&oacute;n cuando el beneficio choca con la conciencia.</p>
-          <p class="slate-extra">Disponible en Amazon Prime Video y Apple TV. Festivales: Helsinki IFF, Goa IFF, Beijing IFF, Pune IFF.</p>
-        </div>
-      </li>
-      <li class="slate-card">
-        <a class="slate-media" href="the-tropic-of-morality.html"><img src="../assets/img/tropic_harbour.jpg" alt="The Tropic of Morality" loading="lazy"/></a>
-        <div class="slate-body">
-          <div class="slate-kicker"><span class="pill pill--dev">En desarrollo</span>Serie &middot; 6 &times; 60&prime; &middot; Drama</div>
-          <a class="slate-title" href="the-tropic-of-morality.html">The Tropic of Morality</a>
-          <p class="slate-log">Una detective antidrogas de Montreal, cuya hija desapareci&oacute; en M&eacute;xico, saca del agua del puerto al abogado finland&eacute;s de un c&aacute;rtel. Ahora tiene que ir a M&eacute;xico como su socia.</p>
-          <p class="slate-extra">Creada y escrita por Jarmo Lampela. Ciudad de M&eacute;xico, Sinaloa, Montreal. Buscamos coproductores y financiadores.</p>
-        </div>
-      </li>
-      <li class="slate-card">
-        <a class="slate-media" href="searching-for-my-surfer-son.html"><img src="../assets/img/surfer_key.jpg" alt="Buscando a mi hijo surfero" loading="lazy"/></a>
-        <div class="slate-body">
-          <div class="slate-kicker"><span class="pill pill--dev">En desarrollo</span>Largometraje &middot; Comedia dram&aacute;tica</div>
-          <a class="slate-title" href="searching-for-my-surfer-son.html">Buscando a mi hijo surfero</a>
-          <p class="slate-log">Emma nunca ha ido a ninguna parte. Cuando condenan a su hijo a 28 años de cárcel en Tailandia y él rechaza cualquier ayuda, ella cruza medio mundo con su hermana, que viaja tan mal como ella.</p>
-        </div>
-      </li>
-      </ul>
+      <p class="reel-tag">Producci&oacute;n de cine internacional &mdash; Barcelona &middot; Finlandia</p>
+      <a class="link-quiet" href="projects.html">Todos los proyectos &rarr;</a>
     </div>
   </section>
-
-    <!-- Estudio -->
-  <section class="section reveal">
-    <div class="container" style="text-align:center">
-      <h2 class="section-title">Estudio</h2>
-      <p style="max-width:640px;margin:0 auto;color:var(--muted)">Tambi&eacute;n hacemos anuncios y v&iacute;deos con historia para marcas, con el mismo oficio que nuestras pel&iacute;culas: guion, imagen y sonido.</p>
-      <a href="estudio.html" style="display:inline-block;margin-top:14px;padding:10px 22px;border:1px solid #c9a96e;color:#c9a96e;text-decoration:none;letter-spacing:.04em">Ver Estudio &rarr;</a>
-    </div>
-  </section>
-
-  <section class="section--spacious reveal">
-    <div class="container">
-      <div class="manifesto" aria-label="Manifesto">
-        <span class="line">Dos largometrajes finalizados.</span>
-        <span class="line muted">Tres en desarrollo.</span>
-        <span class="line">Finlandia &mdash; Espa&ntilde;a.</span>
-        <span class="line muted">Abiertos a coproducci&oacute;n.</span>
-      </div>
-    </div>
-  </section>
-
-  <figure class="fullbleed fullbleed--cinematic reveal">
-    <img src="../assets/img/hospital.jpg" alt="Hospital still"/>
-  </figure>
 
   <footer class="footer">
     <div class="container footer-grid">
@@ -156,5 +124,6 @@ window.addEventListener('scroll', () => {
 }, {passive: true});
 </script>
 <script>/* loopInView */(function(){var v=document.querySelectorAll('video.loop-in-view');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';x.play().catch(function(){})}else{x.pause()}})},{threshold:.35});v.forEach(function(x){o.observe(x)})})();</script>
+<script>/* reelDots */(function(){var d=document.querySelectorAll('.reel-dots a');var r=document.querySelectorAll('.reel');if(!('IntersectionObserver' in window))return;var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=[].indexOf.call(r,e.target);d.forEach(function(x,k){x.classList.toggle('on',k===i)});e.target.classList.add('in')}})},{threshold:.55});r.forEach(function(x){o.observe(x)})})();</script>
 </body>
 </html>
