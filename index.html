@@ -8,7 +8,7 @@
   <meta name="description" content="Buenos Bandidos is an international film production company based in Barcelona, focused on co-productions, development, packaging and distribution partnerships."/>
   <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml"/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap"/>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261212"/>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261212b"/>
 <!-- Google Analytics -->
 <script data-goatcounter="https://buenosbandidos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="alternate" hreflang="en" href="https://buenosbandidos.com/"/>
@@ -88,7 +88,73 @@
     <a class="os-down" href="#os-more" aria-label="More"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
   </section>
 
-  <section class="reel-end" id="os-more">
+  <section class="os-man" id="os-more">
+    <div class="container">
+      <p class="os-man-text">
+        <span class="os-man-line reveal">Two completed features.</span>
+        <span class="os-man-line reveal muted">Three in development.</span>
+        <span class="os-man-line reveal">Finland &mdash; Spain.</span>
+        <span class="os-man-line reveal muted">Open for co-production.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="os-index">
+    <div class="container">
+      <div class="os-index-head reveal"><span>Projects</span><span>06</span></div>
+      <ul class="os-list">
+        <li class="reveal"><a class="os-row" href="don-quijote.html" data-img="assets/img/dq_bench.jpg">
+          <span class="os-row-n">01</span>
+          <span class="os-row-t">Don Quijote de Barcelona</span>
+          <span class="os-row-m">Feature &middot; Drama</span>
+          <span class="os-row-s">Completed &middot; 2026</span>
+        </a></li>
+        <li class="reveal"><a class="os-row" href="alma-de-sant-pere.html" data-img="assets/img/alma_card.jpg">
+          <span class="os-row-n">02</span>
+          <span class="os-row-t">Alma de Sant Pere</span>
+          <span class="os-row-m">Feature &middot; Drama</span>
+          <span class="os-row-s">Completed &middot; 2016</span>
+        </a></li>
+        <li class="reveal"><a class="os-row" href="welder-forger-father-ghost.html" data-img="assets/img/wffg_card.jpg">
+          <span class="os-row-n">03</span>
+          <span class="os-row-t">Welder Forger Father Ghost</span>
+          <span class="os-row-m">Series &middot; Crime Thriller</span>
+          <span class="os-row-s">In development</span>
+        </a></li>
+        <li class="reveal"><a class="os-row" href="the-tropic-of-morality.html" data-img="assets/img/tropic_harbour.jpg">
+          <span class="os-row-n">04</span>
+          <span class="os-row-t">The Tropic of Morality</span>
+          <span class="os-row-m">Series &middot; Thriller</span>
+          <span class="os-row-s">In development</span>
+        </a></li>
+        <li class="reveal"><a class="os-row" href="searching-for-my-surfer-son.html" data-img="assets/img/surfer_key.jpg">
+          <span class="os-row-n">05</span>
+          <span class="os-row-t">Searching for My Surfer Son</span>
+          <span class="os-row-m">Feature &middot; Comedy Drama</span>
+          <span class="os-row-s">In development</span>
+        </a></li>
+        <li class="reveal"><div class="os-row">
+          <span class="os-row-n">06</span>
+          <span class="os-row-t">Yellow Submarine</span>
+          <span class="os-row-m">Series &middot; Thriller / Drama</span>
+          <span class="os-row-s">Script in progress</span>
+        </div></li>
+      </ul>
+    </div>
+    <img class="os-peek" alt="" aria-hidden="true"/>
+  </section>
+
+  <section class="os-est">
+    <div class="container os-est-in reveal">
+      <h2 class="os-est-t">Estudio</h2>
+      <div>
+        <p class="os-est-p">We also make story-driven ads and videos for brands, with the same craft as our films: script, image and sound.</p>
+        <a class="os-btn os-btn--dark" href="estudio.html"><span class="os-btn-dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2l7 4-7 4z"/></svg></span>See Estudio</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="reel-end">
     <div class="container">
       <p class="reel-tag">International film production &mdash; Barcelona</p>
       <a class="link-quiet" href="projects.html">All projects &rarr;</a>
@@ -141,5 +207,8 @@ document.addEventListener('visibilitychange',function(){if(document.hidden)clear
 vid(0,true);arm();
 var ck=document.getElementById('os-time');function tick(){try{ck.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour12:false})}catch(e){}}tick();setInterval(tick,1000);
 })();</script>
+<script>/* osPeek */(function(){var pk=document.querySelector('.os-peek');if(!pk||!matchMedia('(hover:hover)').matches)return;
+document.querySelectorAll('.os-row[data-img]').forEach(function(r){r.addEventListener('mouseenter',function(){pk.src=r.dataset.img;pk.classList.add('on')});r.addEventListener('mouseleave',function(){pk.classList.remove('on')})});
+document.addEventListener('mousemove',function(e){pk.style.transform='translate('+(e.clientX+24)+'px,'+(e.clientY-120)+'px)'},{passive:true})})();</script>
 </body>
 </html>
