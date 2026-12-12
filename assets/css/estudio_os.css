@@ -136,7 +136,7 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 /* work samples: continuous marquee (no step jumps) */
 .est-os #trabajos .reel-grid{display:block!important;overflow:hidden!important;scroll-snap-type:none!important}
 .est-os #trabajos .reel-track{display:flex;gap:clamp(14px,1.6vw,24px);width:max-content;animation:estMarq 20s linear infinite}
-.est-os #trabajos .reel-grid:hover .reel-track,.est-os #trabajos .reel-grid.is-held .reel-track{animation-play-state:paused}
+.est-os #trabajos .reel-grid.is-held .reel-track{animation-play-state:paused}
 @keyframes estMarq{from{transform:translate3d(0,0,0)}to{transform:translate3d(calc(-50% - clamp(14px,1.6vw,24px)/2),0,0)}}
 @media (prefers-reduced-motion:reduce){.est-os #trabajos .reel-track{animation:none}.est-os #trabajos .reel-grid{overflow-x:auto!important}}
 /* smoother: own GPU layer for the moving track and its videos */
