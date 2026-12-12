@@ -1013,3 +1013,5 @@ a.os-card-m:hover video{transform:scale(1.04)}
   .site-header .os-menu-f a{letter-spacing:.1em!important;padding:0!important;margin:0!important}
   .site-header .brand{position:relative;z-index:60}
 }
+.os-deck{margin-top:22px}
+.os-proj .section h1:not(.h1){margin:14px 0 24px}
