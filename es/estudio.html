@@ -22,7 +22,7 @@
   <meta property="og:image:height" content="630"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <link rel="icon" href="../assets/img/estudio/bb_estudio_mark.svg" type="image/svg+xml"/>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261213e"/>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261213f"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap"/>
   <style>
@@ -428,5 +428,6 @@ document.querySelectorAll('video[controls]').forEach(function(v){v.controls=fals
 <script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
 <script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
 var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
+<script>/* osPause */(function(){var h=document.querySelector('.os,.project-hero,.os-phero,.est-hero');if(!h||!h.querySelector('video'))return;var es=document.documentElement.lang==='es';var L=es?['Pausar vídeo','Reproducir vídeo']:['Pause video','Play video'];var b=document.createElement('button');b.type='button';b.className='os-pause';b.setAttribute('aria-label',L[0]);b.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path class="pz" d="M3 2h2v8H3zM7 2h2v8H7z"/><path class="pl" d="M3 2l7 4-7 4z"/></svg>';h.appendChild(b);b.addEventListener('click',function(){var p=!window.osPaused;window.osPaused=p;b.classList.toggle('is-paused',p);b.setAttribute('aria-label',L[p?1:0]);h.querySelectorAll('video').forEach(function(v){if(p)v.pause();else if(v.closest('.os-slide')?v.closest('.os-slide').classList.contains('is-on'):true){var q=v.play();if(q)q.catch(function(){})}})})})();</script>
 </body>
 </html>

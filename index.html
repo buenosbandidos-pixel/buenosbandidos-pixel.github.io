@@ -8,8 +8,8 @@
   <meta name="description" content="Buenos Bandidos is an international film production company based in Barcelona, focused on co-productions, development, packaging and distribution partnerships."/>
   <link rel="icon" href="assets/img/logo.svg?v=2" type="image/svg+xml"/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap"/>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261213c"/>
-<!-- Google Analytics -->
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261213d"/>
+<!-- GoatCounter: cookieless visit statistics -->
 <script data-goatcounter="https://buenosbandidos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="alternate" hreflang="en" href="https://buenosbandidos.com/"/>
   <link rel="alternate" hreflang="es" href="https://buenosbandidos.com/es/"/>
@@ -24,6 +24,7 @@
   <meta name="twitter:card" content="summary_large_image"/>
   <link rel="canonical" href="https://buenosbandidos.com/"/>
 <script>/* reduced motion: no autoplay */if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){HTMLMediaElement.prototype.play=function(){return Promise.resolve()};document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('video').forEach(function(v){v.removeAttribute('autoplay');v.pause()})})}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://buenosbandidos.com/#org", "name": "Buenos Bandidos Producción, S.L.", "alternateName": "Buenos Bandidos", "url": "https://buenosbandidos.com/", "logo": "https://buenosbandidos.com/assets/img/og_buenos_bandidos.jpg", "email": "info@buenosbandidos.com", "telephone": "+34 634 091 789", "taxID": "B19371988", "address": {"@type": "PostalAddress", "streetAddress": "Passatge del Rellotge 1, 3.º 1.ª", "postalCode": "08002", "addressLocality": "Barcelona", "addressCountry": "ES"}, "founder": [{"@type": "Person", "name": "Juha Kukkonen"}, {"@type": "Person", "name": "Jarmo Lampela"}], "sameAs": ["https://www.instagram.com/estudiobuenosbandidos/"]}</script>
 </head>
 <body class="os-page"><a id="top"></a>
 
@@ -283,9 +284,9 @@ window.addEventListener('scroll', () => {
 <script>/* osCarousel */(function(){
 var sl=[].slice.call(document.querySelectorAll('.os-slide'));if(!sl.length)return;
 var i=0,t,ix=document.getElementById('os-i'),DUR=9000;
-function vid(k,on){var v=sl[k].querySelector('video');if(!v)return;if(on){v.preload='auto';try{v.currentTime=0}catch(e){}var p=v.play();if(p)p.catch(function(){})}else v.pause()}
+function vid(k,on){var v=sl[k].querySelector('video');if(!v)return;if(on){v.preload="auto";if(window.osPaused)return;try{v.currentTime=0}catch(e){}var p=v.play();if(p)p.catch(function(){})}else v.pause()}
 function go(k){sl[i].classList.remove('is-on');vid(i,false);i=(k+sl.length)%sl.length;sl[i].classList.add('is-on');vid(i,true);ix.textContent=('0'+(i+1)).slice(-2);arm()}
-function arm(){clearTimeout(t);t=setTimeout(function(){go(i+1)},DUR)}
+function arm(){clearTimeout(t);t=setTimeout(function(){if(window.osPaused)arm();else go(i+1)},DUR)}
 document.querySelector('.os-prev').addEventListener('click',function(){go(i-1)});
 document.querySelector('.os-next').addEventListener('click',function(){go(i+1)});
 document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
@@ -303,5 +304,6 @@ addEventListener('scroll',upd,{passive:true});upd()})})();</script>
 <script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
 var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 <script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
+<script>/* osPause */(function(){var h=document.querySelector('.os,.project-hero,.os-phero,.est-hero');if(!h||!h.querySelector('video'))return;var es=document.documentElement.lang==='es';var L=es?['Pausar vídeo','Reproducir vídeo']:['Pause video','Play video'];var b=document.createElement('button');b.type='button';b.className='os-pause';b.setAttribute('aria-label',L[0]);b.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path class="pz" d="M3 2h2v8H3zM7 2h2v8H7z"/><path class="pl" d="M3 2l7 4-7 4z"/></svg>';h.appendChild(b);b.addEventListener('click',function(){var p=!window.osPaused;window.osPaused=p;b.classList.toggle('is-paused',p);b.setAttribute('aria-label',L[p?1:0]);h.querySelectorAll('video').forEach(function(v){if(p)v.pause();else if(v.closest('.os-slide')?v.closest('.os-slide').classList.contains('is-on'):true){var q=v.play();if(q)q.catch(function(){})}})})})();</script>
 </body>
 </html>

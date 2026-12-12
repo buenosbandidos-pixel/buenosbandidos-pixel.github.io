@@ -7,14 +7,14 @@
   <meta name="description" content="Searching for My Surfer Son, a feature film written and directed by Jarmo Lampela. Emma has never been anywhere. When her son is sentenced to 28 years in a Thai prison, she flies to the other side of the world with her sister. In development with Buenos Bandidos."/>
   <meta property="og:title" content="Searching for My Surfer Son — Buenos Bandidos"/>
   <meta property="og:description" content="A feature film by Jarmo Lampela. A mother who has never been anywhere, her sister, and a son in a Thai prison. In development."/>
-  <meta property="og:image" content="https://buenosbandidos.com/assets/img/surfer_key.jpg"/>
+  <meta property="og:image" content="https://buenosbandidos.com/assets/img/og/og_surfer_key.jpg"/>
   <meta property="og:type" content="video.movie"/>
   <link rel="icon" href="assets/img/logo.svg?v=2" type="image/svg+xml"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap"/>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261213c"/>
-<!-- Google Analytics -->
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261213d"/>
+<!-- GoatCounter: cookieless visit statistics -->
 <script data-goatcounter="https://buenosbandidos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="alternate" hreflang="en" href="https://buenosbandidos.com/searching-for-my-surfer-son.html"/>
   <link rel="alternate" hreflang="es" href="https://buenosbandidos.com/es/searching-for-my-surfer-son.html"/>
@@ -189,5 +189,6 @@ window.addEventListener('scroll', () => {
 <script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
 var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 <script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
+<script>/* osPause */(function(){var h=document.querySelector('.os,.project-hero,.os-phero,.est-hero');if(!h||!h.querySelector('video'))return;var es=document.documentElement.lang==='es';var L=es?['Pausar vídeo','Reproducir vídeo']:['Pause video','Play video'];var b=document.createElement('button');b.type='button';b.className='os-pause';b.setAttribute('aria-label',L[0]);b.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path class="pz" d="M3 2h2v8H3zM7 2h2v8H7z"/><path class="pl" d="M3 2l7 4-7 4z"/></svg>';h.appendChild(b);b.addEventListener('click',function(){var p=!window.osPaused;window.osPaused=p;b.classList.toggle('is-paused',p);b.setAttribute('aria-label',L[p?1:0]);h.querySelectorAll('video').forEach(function(v){if(p)v.pause();else if(v.closest('.os-slide')?v.closest('.os-slide').classList.contains('is-on'):true){var q=v.play();if(q)q.catch(function(){})}})})})();</script>
 </body>
 </html>
