@@ -183,7 +183,7 @@
     @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
     .reel-grid .reel.last{grid-column:auto}
   </style>
-  <link rel="stylesheet" href="assets/css/estudio_os.css?v=14"/>
+  <link rel="stylesheet" href="assets/css/estudio_os.css?v=15"/>
 </head>
 <body class="os-page est-os"><a id="top"></a>
 
@@ -439,5 +439,12 @@ var f=[].filter.call(document.querySelectorAll('iframe[src*="player.vimeo.com"]'
 if(d.event==='ready')reg(f);
 if(d.event==='ended'){if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();if(f.__vpost){f.replaceWith(f.__vpost)}else{f.contentWindow.postMessage(JSON.stringify({method:'unload'}),'https://player.vimeo.com')}}});
 document.querySelectorAll('iframe[src*="player.vimeo.com"]').forEach(function(f){if(f.src.indexOf('api=1')<0)f.src+=(f.src.indexOf('?')<0?'?':'&')+'api=1'})})();</script>
+<script>/* samplesCarousel: work samples advance automatically like a carousel */(function(){var g=document.querySelector('#trabajos .reel-grid');if(!g)return;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var hold=false,busy=false;function card(){var r=g.querySelector('.reel');return r?r.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||16):300}
+g.addEventListener('mouseenter',function(){hold=true});g.addEventListener('mouseleave',function(){hold=false});
+g.addEventListener('touchstart',function(){hold=true;clearTimeout(g._t);g._t=setTimeout(function(){hold=false},6000)},{passive:true});
+g.addEventListener('focusin',function(){hold=true});g.addEventListener('focusout',function(){hold=false});
+function playing(){return [].some.call(g.querySelectorAll('video'),function(v){return !v.paused&&!v.muted})||g.querySelector('iframe')}
+setInterval(function(){if(hold||document.hidden||playing()||window.osPaused)return;var end=g.scrollLeft+g.clientWidth>=g.scrollWidth-8;if(end)g.scrollTo({left:0,behavior:'smooth'});else g.scrollBy({left:card(),behavior:'smooth'})},2600)})();</script>
 </body>
 </html>
