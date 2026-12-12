@@ -927,3 +927,12 @@ a.os-card-m:hover video{transform:scale(1.04)}
 .factg-k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(240,236,228,.45);margin-bottom:10px}
 .factg-v{font-family:var(--display);font-size:clamp(20px,2vw,28px);line-height:1.05;text-transform:uppercase;color:#fff}
 @media (max-width:760px){.factg{grid-template-columns:repeat(2,minmax(0,1fr))}.factg-cell:nth-child(3){padding-left:0;border-left:0}.factg-cell:nth-child(n+3){border-top:1px solid rgba(240,236,228,.07)}}
+/* project pages: Offscreen-style section bars, more projects, CTA */
+.os-bar--sec{margin-bottom:28px}
+.os-proj .os-bar{font-family:var(--mono)}
+.os-more-sec{padding:clamp(64px,10vh,120px) 0 clamp(40px,6vh,72px);overflow:hidden;border-top:1px solid rgba(240,236,228,.08)}
+.os-more-sec .os-strip-word{margin-bottom:clamp(32px,5vh,56px)}
+.os-grid--more{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.os-cta{padding:clamp(56px,9vh,110px) 0 clamp(72px,12vh,140px);text-align:center}
+.os-cta .os-h{margin-bottom:18px}
+.os-cta-l{font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:rgba(240,236,228,.6);margin:0 0 8px}
