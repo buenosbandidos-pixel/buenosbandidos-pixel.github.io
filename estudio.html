@@ -183,7 +183,7 @@
     @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
     .reel-grid .reel.last{grid-column:auto}
   </style>
-  <link rel="stylesheet" href="assets/css/estudio_os.css?v=12"/>
+  <link rel="stylesheet" href="assets/css/estudio_os.css?v=13"/>
 </head>
 <body class="os-page est-os"><a id="top"></a>
 
@@ -418,10 +418,10 @@ window.addEventListener('scroll', () => {
 }, {passive: true});
 </script>
 <script>
-document.querySelectorAll('.vpost').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=b.dataset.src+'&autoplay=1';f.allow='autoplay; fullscreen; picture-in-picture';f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');f.title=b.dataset.title;b.replaceWith(f);});});
+document.querySelectorAll('.vpost').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=b.dataset.src+'&autoplay=1&api=1';f.__vpost=b;f.allow='autoplay; fullscreen; picture-in-picture';f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');f.title=b.dataset.title;b.replaceWith(f);});});
 </script>
 <script>
-document.querySelectorAll('video[controls]').forEach(function(v){v.controls=false;var w=document.createElement('div');w.className='vwrap';v.parentNode.insertBefore(w,v);w.appendChild(v);var b=document.createElement('button');b.type='button';b.className='vplay';b.setAttribute('aria-label','Play: '+(v.title||'video'));w.appendChild(b);b.addEventListener('click',function(){b.remove();v.controls=true;v.play();});});
+document.querySelectorAll('video[controls]').forEach(function(v){v.controls=false;var w=document.createElement('div');w.className='vwrap';v.parentNode.insertBefore(w,v);w.appendChild(v);var b=document.createElement('button');b.type='button';b.className='vplay';b.setAttribute('aria-label','Play: '+(v.title||'video'));w.appendChild(b);b.addEventListener('click',function(){b.hidden=true;v.controls=true;v.play();});v.addEventListener('ended',function(){if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();v.controls=false;v.currentTime=0;v.load();b.hidden=false;});});
 </script>
 <script>/* osClock */(function(){function t(){var s=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour12:false});document.querySelectorAll('.os-time').forEach(function(e){e.textContent=s})}t();setInterval(t,1000)})();</script>
 <script src="assets/js/clac.js" data-endpoint="https://bb-clac-chat.bb-clac-chat.workers.dev" data-pop-delay="30000" defer></script>
@@ -429,5 +429,11 @@ document.querySelectorAll('video[controls]').forEach(function(v){v.controls=fals
 <script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
 var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 <script>/* osPause */(function(){var h=document.querySelector('.os,.project-hero,.os-phero,.est-hero');if(!h||!h.querySelector('video'))return;var es=document.documentElement.lang==='es';var L=es?['Pausar vídeo','Reproducir vídeo']:['Pause video','Play video'];var b=document.createElement('button');b.type='button';b.className='os-pause';b.setAttribute('aria-label',L[0]);b.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path class="pz" d="M3 2h2v8H3zM7 2h2v8H7z"/><path class="pl" d="M3 2l7 4-7 4z"/></svg>';h.appendChild(b);b.addEventListener('click',function(){var p=!window.osPaused;window.osPaused=p;b.classList.toggle('is-paused',p);b.setAttribute('aria-label',L[p?1:0]);h.querySelectorAll('video').forEach(function(v){if(p)v.pause();else if(v.closest('.os-slide')?v.closest('.os-slide').classList.contains('is-on'):true){var q=v.play();if(q)q.catch(function(){})}})})})();</script>
+<script>/* vimeoReset: back to the start screen when a video ends */(function(){function reg(f){try{f.contentWindow.postMessage(JSON.stringify({method:'addEventListener',value:'ended'}),'https://player.vimeo.com')}catch(e){}}
+window.addEventListener('message',function(e){if(!/^https:\/\/player\.vimeo\.com$/.test(e.origin))return;var d;try{d=typeof e.data==='string'?JSON.parse(e.data):e.data}catch(x){return}
+var f=[].filter.call(document.querySelectorAll('iframe[src*="player.vimeo.com"]'),function(i){return i.contentWindow===e.source})[0];if(!f)return;
+if(d.event==='ready')reg(f);
+if(d.event==='ended'){if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();if(f.__vpost){f.replaceWith(f.__vpost)}else{f.contentWindow.postMessage(JSON.stringify({method:'unload'}),'https://player.vimeo.com')}}});
+document.querySelectorAll('iframe[src*="player.vimeo.com"]').forEach(function(f){if(f.src.indexOf('api=1')<0)f.src+=(f.src.indexOf('?')<0?'?':'&')+'api=1'})})();</script>
 </body>
 </html>
