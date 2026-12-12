@@ -103,3 +103,10 @@
 .est-os #trabajos .reel>.card-k,.est-os #trabajos .reel>.card-t,.est-os #trabajos .reel>.card-s{order:2}
 .est-os #trabajos .reel>.frame{order:1;margin-bottom:12px}
 .est-os #trabajos .reel{display:flex!important;flex-direction:column}
+@media (max-width:760px){
+  .est-os .os-menu-btn[aria-expanded="true"]{background:var(--red);border-color:var(--red)}
+  .est-os .os-menu-nav a:hover{color:var(--red-hi)}
+  .est-os .os-menu-f .os-menu-lang{color:var(--blue-hi)}
+  .est-os .site-header .brand-text{font-size:.95rem}
+}
+@media (max-width:760px){.est-os .site-header .os-menu-nav a{display:block!important}}

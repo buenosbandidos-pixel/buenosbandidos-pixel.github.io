@@ -183,7 +183,7 @@
     @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
     .reel-grid .reel.last{grid-column:auto}
   </style>
-  <link rel="stylesheet" href="assets/css/estudio_os.css?v=4"/>
+  <link rel="stylesheet" href="assets/css/estudio_os.css?v=6"/>
 </head>
 <body class="os-page est-os"><a id="top"></a>
 
@@ -202,7 +202,9 @@
       <a href="#contacto">Contact</a>
       <a class="lang" href="es/estudio.html" lang="es">ES</a>
     </nav>
+  <button class="os-menu-btn" type="button" aria-expanded="false" aria-controls="os-menu" data-open="Menu" data-close="Close">Menu</button>
   </div>
+<div class="os-menu" id="os-menu" hidden><nav class="os-menu-nav" aria-label="Menu"><a href="#giro">Twist ads</a><a href="#trabajos">Samples</a><a href="#caso">How it's made</a><a href="#servicios">Services</a><a href="#contacto">Contact</a></nav><div class="os-menu-f"><a class="os-menu-lang" href="es/estudio.html" lang="es">Espa&ntilde;ol</a><a href="index.html">Buenos Bandidos &rarr;</a><a href="mailto:info@buenosbandidos.com">info@buenosbandidos.com</a><a href="https://wa.me/34634091789">WhatsApp +34 634 091 789</a></div></div>
 </header>
 
 <main>
@@ -424,5 +426,6 @@ document.querySelectorAll('video[controls]').forEach(function(v){v.controls=fals
 </script>
 <script>/* osClock */(function(){function t(){var s=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour12:false});document.querySelectorAll('.os-time').forEach(function(e){e.textContent=s})}t();setInterval(t,1000)})();</script>
 <script src="assets/js/clac.js" data-endpoint="https://bb-clac-chat.bb-clac-chat.workers.dev" data-pop-delay="30000" defer></script>
+<script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
 </body>
 </html>

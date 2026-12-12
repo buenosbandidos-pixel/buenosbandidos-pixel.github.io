@@ -22,9 +22,9 @@
   <meta property="og:image:height" content="630"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <link rel="icon" href="../assets/img/estudio/bb_estudio_mark.svg" type="image/svg+xml"/>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261212z"/>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261213e"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600&amp;display=swap"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap"/>
   <style>
     :root{--muted:#c2bbaf}
     .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(20px,3vw,32px);margin-top:var(--space-xs)}
@@ -183,8 +183,9 @@
     @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
     .reel-grid .reel.last{grid-column:auto}
   </style>
+  <link rel="stylesheet" href="../assets/css/estudio_os.css?v=6"/>
 </head>
-<body><a id="top"></a>
+<body class="os-page est-os"><a id="top"></a>
 
 
 <header class="site-header">
@@ -201,20 +202,25 @@
       <a href="#contacto">Contacto</a>
       <a class="lang" href="../estudio.html" lang="en">EN</a>
     </nav>
+  <button class="os-menu-btn" type="button" aria-expanded="false" aria-controls="os-menu" data-open="Menú" data-close="Cerrar">Menú</button>
   </div>
+<div class="os-menu" id="os-menu" hidden><nav class="os-menu-nav" aria-label="Menú"><a href="#giro">Con giro</a><a href="#trabajos">Muestras</a><a href="#caso">Cómo se hace</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a></nav><div class="os-menu-f"><a class="os-menu-lang" href="../estudio.html" lang="en">English</a><a href="index.html">Buenos Bandidos &rarr;</a><a href="mailto:info@buenosbandidos.com">info@buenosbandidos.com</a><a href="https://wa.me/34634091789">WhatsApp +34 634 091 789</a></div></div>
 </header>
 
 <main>
 
-  <section class="contact-intro hero-v">
+  <section class="contact-intro hero-v est-hero">
     <video autoplay muted loop playsinline preload="auto" poster="../assets/video/estudio/hero_giro.jpg?v=2" aria-hidden="true"><source src="../assets/video/estudio/hero_giro.mp4?v=2" type="video/mp4"/></video>
     <div class="container narrow">
       <div class="kicker">Estudio · Anuncios y vídeos de cine para marcas</div>
       <h1>Vídeos y campañas<br/><em>con oficio de cine.</em></h1>
       <p>Guion, imagen y sonido de cine para tu marca, hechos por productores de largometrajes, y campañas en redes construidas de principio a fin por una especialista en marketing.</p>
-      <a class="cta cta-solid" href="#contacto" style="margin-top:var(--space-xs)">Pedir una idea</a>
+      <a class="os-btn est-btn" href="#contacto"><span class="os-btn-dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2l7 4-7 4z"/></svg></span>Pedir una idea</a>
     </div>
+    <div class="os-clock est-clock" aria-hidden="true"><span class="os-clock-dot"></span>BARCELONA <i>//</i> <b class="os-time">--:--:--</b></div>
   </section>
+
+  <section class="est-brand" aria-hidden="true"><div class="est-word"><span>Buenos Bandidos</span><em>Estudio</em></div></section>
 
   <section class="section reveal">
     <div class="container">
@@ -225,8 +231,8 @@
 
   <section class="section reveal" id="giro">
     <div class="container">
-      <div class="kicker">Anuncios con giro</div>
-      <h2 class="heading-md">Una historia corta. Un final que nadie espera.</h2>
+      <div class="os-bar os-bar--sec"><span>01</span><span>// Anuncios con giro</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">Una historia corta. <em>Un final que nadie espera.</em></h2>
       <p style="color:var(--muted);max-width:var(--narrow)">Dos anuncios de muestra para marcas ficticias. Personajes, diálogo y un giro al final: así una marca se queda en la cabeza.</p>
       <div class="giro-grid">
         <div class="reel">
@@ -247,7 +253,8 @@
 
   <section class="section reveal" id="trabajos">
     <div class="container">
-      <h2 class="heading-md">Muestras de trabajo</h2>
+      <div class="os-bar os-bar--sec"><span>02</span><span>// Muestras de trabajo</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">Muestras de <em>trabajo</em></h2>
       <div class="reel-grid">
         <div class="reel">
           <div class="card-k">Reel</div><h3 class="card-t">Ónix Grill House</h3><div class="card-s">Restaurante</div>
@@ -280,8 +287,8 @@
   <section class="section reveal" id="quetzalin">
     <div class="container q-case">
       <div>
-        <div class="kicker">Sitio web</div>
-        <h2 class="heading-md">Una web para Quetzalin.</h2>
+        <div class="os-bar os-bar--sec"><span>03</span><span>// Sitio web</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">Una web para <em>Quetzalin.</em></h2>
         <p style="color:var(--muted);max-width:var(--narrow)">Quetzalin diseña e instala jardines en México. Le hicimos una web sencilla con fotos de sus proyectos reales, el antes y después y un botón directo a WhatsApp.</p>
         <a class="cta" href="#contacto" style="margin-top:var(--space-xs)">¿Necesitas una web? Pide una idea</a>
       </div>
@@ -291,8 +298,8 @@
 
   <section class="section reveal" id="caso">
     <div class="container">
-      <div class="kicker">Cómo se hace</div>
-      <h2 class="heading-md">Una noticia. El mismo día, un anuncio.</h2>
+      <div class="os-bar os-bar--sec"><span>04</span><span>// Cómo se hace</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">Una noticia. <em>El mismo día, un anuncio.</em></h2>
       <p style="color:var(--muted);max-width:var(--narrow)">Leímos una noticia sobre reciclaje químico y la convertimos en un anuncio de 20 segundos en español.</p>
       <div class="case-grid">
         <div><div class="script news"><div class="sh">NOTICIA</div><p class="hl">Una planta en Tarragona transformará hasta 400.000 toneladas de residuos al año en metanol.</p><p>Prensa · 2025</p></div><div class="cap">1 · Noticia</div></div>
@@ -312,7 +319,8 @@
 
   <section class="section reveal" id="servicios">
     <div class="container">
-      <h2 class="heading-md">Servicios</h2>
+      <div class="os-bar os-bar--sec"><span>05</span><span>// Servicios</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h"><em>Servicios</em></h2>
       <div class="svc-grid">
         <div class="svc">
           <h3>Publicidad en redes</h3>
@@ -337,7 +345,8 @@
 
   <section class="section reveal">
     <div class="container">
-      <h2 class="heading-md">Cómo trabajamos</h2>
+      <div class="os-bar os-bar--sec"><span>06</span><span>// Cómo trabajamos</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">Cómo <em>trabajamos</em></h2>
       <ol class="steps">
         <li><span>Una llamada de 15 minutos: qué hay que contar, a quién y dónde se publica.</span></li>
         <li><span>Una idea, propuesta y presupuesto en 48 horas.</span></li>
@@ -350,7 +359,8 @@
 
   <section class="section reveal">
     <div class="container">
-      <h2 class="heading-md">Quiénes somos</h2>
+      <div class="os-bar os-bar--sec"><span>07</span><span>// Quiénes somos</span><span class="os-bar-r">Estudio</span></div>
+      <h2 class="heading-md est-h">Quiénes <em>somos</em></h2>
       <div class="team">
         <div>
           <img class="avatar" src="../assets/img/estudio/juha_avatar.jpg" alt="Juha Kukkonen"/>
@@ -373,19 +383,25 @@
     <div class="container">
       <div class="kicker">Contacto</div>
       <h2 class="final-h">Cuéntanos tu producto.<br/><em>En 48 horas te enviamos una idea.</em></h2>
-      <a class="cta cta-solid" href="mailto:info@buenosbandidos.com?subject=Estudio">Escríbenos</a>
+      <a class="os-btn est-btn" href="mailto:info@buenosbandidos.com?subject=Estudio"><span class="os-btn-dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2l7 4-7 4z"/></svg></span>Escríbenos</a>
       <a class="cta cta-ig" href="https://www.instagram.com/estudiobuenosbandidos/" target="_blank" rel="noopener" style="margin-left:.6rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align:-3px;margin-right:.45rem"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
       <a class="cta cta-ig" href="https://wa.me/34634091789?text=Hola%2C%20quiero%20una%20idea%20para%20mi%20marca" target="_blank" rel="noopener" style="margin-left:.6rem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align:-3px;margin-right:.45rem"><path d="M3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2 2.9 2.6 5.5 5.6 6l1.2-1.4-1.9-1-.9.8c-1.1-.5-2-1.4-2.5-2.5l.8-.9-1-1.9z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
       <p style="color:var(--muted);margin-top:1rem;font-size:.95rem">¿Prefieres preguntar primero? La Bandida te responde en el chat, abajo a la derecha.</p>
     </div>
   </section>
 
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div>Barcelona · <a href="https://www.instagram.com/estudiobuenosbandidos/" rel="me noopener" target="_blank">Instagram</a></div>
-      <div class="smallnav"><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></div>
-      <div>&copy; 2026 Buenos Bandidos Producción, S.L.</div>
+  <section class="os-strip est-strip" aria-hidden="true"><div class="os-strip-word"><span>&Oacute;nix Grill House &middot; Lummin Face &middot; Axtral &middot; Casa Lumbre &middot; SansOx &middot; Ryhm&auml;teatteri &middot; Quetzalin &middot; </span><span>&Oacute;nix Grill House &middot; Lummin Face &middot; Axtral &middot; Casa Lumbre &middot; SansOx &middot; Ryhm&auml;teatteri &middot; Quetzalin &middot; </span></div></section>
+
+  <footer class="footer os-foot">
+    <div class="container">
+      <div class="os-foot-g">
+        <div><div class="os-foot-h">Navegaci&oacute;n</div><a href="index.html">Inicio</a><a href="projects.html">Proyectos</a><a href="industry.html">Industria</a><a href="estudio.html">Estudio</a><a href="contact.html">Contacto</a></div>
+        <div><div class="os-foot-h">Contacto</div><a href="mailto:info@buenosbandidos.com">info@buenosbandidos.com</a><a href="tel:+34634091789">+34 634 091 789</a><a href="https://www.instagram.com/estudiobuenosbandidos/" rel="me noopener" target="_blank">Instagram</a><span>Barcelona, Espa&ntilde;a</span></div>
+        <div><div class="os-foot-h">Legal</div><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a></div>
+      </div>
     </div>
+    <div class="os-foot-word est-foot-word" aria-hidden="true"><span>Bandidos</span><em>Estudio</em></div>
+    <div class="container os-foot-b"><span>&copy; 2026 Buenos Bandidos Producci&oacute;n, S.L.</span><span>Barcelona</span></div>
   </footer>
 
 </main>
@@ -408,6 +424,8 @@ document.querySelectorAll('.vpost').forEach(function(b){b.addEventListener('clic
 <script>
 document.querySelectorAll('video[controls]').forEach(function(v){v.controls=false;var w=document.createElement('div');w.className='vwrap';v.parentNode.insertBefore(w,v);w.appendChild(v);var b=document.createElement('button');b.type='button';b.className='vplay';b.setAttribute('aria-label','Reproducir: '+(v.title||'vídeo'));w.appendChild(b);b.addEventListener('click',function(){b.remove();v.controls=true;v.play();});});
 </script>
+<script>/* osClock */(function(){function t(){var s=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour12:false});document.querySelectorAll('.os-time').forEach(function(e){e.textContent=s})}t();setInterval(t,1000)})();</script>
 <script src="../assets/js/clac.js" data-endpoint="https://bb-clac-chat.bb-clac-chat.workers.dev" data-pop-delay="30000" defer></script>
+<script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
 </body>
 </html>
