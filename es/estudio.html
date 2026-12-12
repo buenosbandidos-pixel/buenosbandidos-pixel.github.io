@@ -183,7 +183,7 @@
     @media (max-width:640px){#caso .svc-grid{grid-template-columns:1fr}}
     .reel-grid .reel.last{grid-column:auto}
   </style>
-  <link rel="stylesheet" href="../assets/css/estudio_os.css?v=19"/>
+  <link rel="stylesheet" href="../assets/css/estudio_os.css?v=20"/>
 </head>
 <body class="os-page est-os"><a id="top"></a>
 
@@ -251,7 +251,7 @@
         </div>
         <div class="reel">
           <div class="card-k">Cliente · Vídeo explicativo</div><h3 class="card-t">SansOx</h3><div class="card-s">Tecnología del agua</div>
-          <div class="frame v"><button class="vpost" type="button" data-src="https://player.vimeo.com/video/1249313187?h=c718b93b78&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" data-title="SansOx: residuos de medicamentos en el agua" aria-label="Reproducir: SansOx: residuos de medicamentos en el agua" style="background-image:url(../assets/video/estudio/sansox_explicativo.jpg)"><video class="vpost-prev" muted loop playsinline autoplay preload="none" aria-hidden="true" src="../assets/video/estudio/preview/sansox.mp4?v=1"></video></button></div>
+          <div class="frame v"><button class="vpost" type="button" data-src="https://player.vimeo.com/video/1249313187?h=c718b93b78&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" data-title="SansOx: residuos de medicamentos en el agua" aria-label="Reproducir: SansOx: residuos de medicamentos en el agua" style="background-image:url(../assets/video/estudio/sansox_explicativo.jpg)"><video class="vpost-prev" muted loop playsinline preload="metadata" aria-hidden="true" src="../assets/video/estudio/preview/sansox.mp4?v=1"></video></button></div>
         </div>
         <div class="reel last">
           <div class="card-k">Cliente · Anuncio</div><h3 class="card-t">Ryhmäteatteri</h3><div class="card-s">Oliver Twist · Teatro, Helsinki</div>
@@ -275,7 +275,7 @@
         </div>
         <div class="reel reel-clone" aria-hidden="true">
           <div class="card-k">Cliente · Vídeo explicativo</div><h3 class="card-t">SansOx</h3><div class="card-s">Tecnología del agua</div>
-          <div class="frame v"><button class="vpost" type="button" data-src="https://player.vimeo.com/video/1249313187?h=c718b93b78&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" data-title="SansOx: residuos de medicamentos en el agua" aria-label="Reproducir: SansOx: residuos de medicamentos en el agua" style="background-image:url(../assets/video/estudio/sansox_explicativo.jpg)"><video class="vpost-prev" muted loop playsinline autoplay preload="none" aria-hidden="true" src="../assets/video/estudio/preview/sansox.mp4?v=1"></video></button></div>
+          <div class="frame v"><button class="vpost" type="button" data-src="https://player.vimeo.com/video/1249313187?h=c718b93b78&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" data-title="SansOx: residuos de medicamentos en el agua" aria-label="Reproducir: SansOx: residuos de medicamentos en el agua" style="background-image:url(../assets/video/estudio/sansox_explicativo.jpg)"><video class="vpost-prev" muted loop playsinline preload="metadata" aria-hidden="true" src="../assets/video/estudio/preview/sansox.mp4?v=1"></video></button></div>
         </div>
         <div class="reel reel-clone last" aria-hidden="true">
           <div class="card-k">Cliente · Anuncio</div><h3 class="card-t">Ryhmäteatteri</h3><div class="card-s">Oliver Twist · Teatro, Helsinki</div>
@@ -450,7 +450,7 @@ document.querySelectorAll('video[controls]').forEach(function(v){v.controls=fals
 </script>
 <script>/* samplePreview: work samples play as silent loops; click = full video with sound */(function(){var vs=[].slice.call(document.querySelectorAll('video[data-preview]'));vs.forEach(function(v){var s=v.querySelector('source');v.dataset.full=s?s.getAttribute('src'):v.dataset.full;if(s)s.remove();v.muted=true;v.loop=true;v.autoplay=true;v.preload='auto';v.src=v.dataset.preview;v.classList.add('vprev')});
 var pv=vs.concat([].slice.call(document.querySelectorAll('video.vpost-prev')));var sec=document.getElementById('trabajos');if(!('IntersectionObserver' in window)){pv.forEach(function(v){v.play()});return}
-var root=document.querySelector('#trabajos .reel-grid');var o=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(!v.classList.contains('vprev')&&!v.classList.contains('vpost-prev'))return;if(e.isIntersecting){var p=v.play();if(p)p.catch(function(){})}else v.pause()})},{root:root,rootMargin:'0px 360px 0px 360px',threshold:0});pv.forEach(function(v){if(v.closest('#trabajos'))o.observe(v)})})();</script>
+pv.forEach(function(v){v.autoplay=false;v.removeAttribute('autoplay');v.pause()});[].forEach.call(document.querySelectorAll('#trabajos .reel'),function(c){var v=c.querySelector('video.vprev,video.vpost-prev');if(!v)return;c.addEventListener('mouseenter',function(){c.closest('.reel-grid').classList.add('is-hover');var p=v.play();if(p)p.catch(function(){})});c.addEventListener('mouseleave',function(){c.closest('.reel-grid').classList.remove('is-hover');if(v.classList.contains('vprev')||v.classList.contains('vpost-prev')){v.pause()}})})})();</script>
 
 <script>/* osClock */(function(){function t(){var s=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour12:false});document.querySelectorAll('.os-time').forEach(function(e){e.textContent=s})}t();setInterval(t,1000)})();</script>
 <script src="../assets/js/clac.js" data-endpoint="https://bb-clac-chat.bb-clac-chat.workers.dev" data-pop-delay="30000" defer></script>
