@@ -43,7 +43,7 @@
 
   <!-- Hero: key art -->
   <figure class="fullbleed" style="margin:0; padding-top:clamp(88px,10vh,120px)">
-    <img src="../assets/img/wffg_workshop.jpg" alt="Callum Boyd en su taller del puerto de Pittenweem junto a un Citroën DS negro."/>
+    <video autoplay muted loop playsinline poster="../assets/img/wffg_hero_poster.jpg" aria-label="Callum Boyd en su taller del puerto de Pittenweem junto a un Citroën DS negro."><source src="../assets/video/wffg_hero.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:12px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Arte conceptual</p>
@@ -64,7 +64,7 @@
 
   <!-- Banda de imagen -->
   <figure class="fullbleed fullbleed--cinematic reveal" style="margin-bottom:0">
-    <img src="../assets/img/wffg_studio.jpg" alt="Callum pinta un retrato al estilo de Vermeer en su estudio secreto del desván." loading="lazy" style="aspect-ratio:2/1; object-position:center 30%"/>
+    <video class="loopv" muted loop playsinline preload="none" poster="../assets/video/loops/c_wffg_ullakko.jpg" aria-label="Callum pinta un retrato al estilo de Vermeer en su estudio secreto del desván." style="width:100%;display:block;object-fit:cover;aspect-ratio:2/1; object-position:center 30%"><source src="../assets/video/loops/c_wffg_ullakko.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:10px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Arte conceptual</p>
@@ -98,9 +98,9 @@
     <div class="container">
       <div class="kicker">Arte conceptual</div>
       <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:18px">
-        <img src="../assets/img/wffg_auction.jpg" alt="La investigadora de Interpol Elena Vega estudia un Vermeer recién aparecido en una subasta en Ámsterdam." loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:6px"/>
-        <img src="../assets/img/wffg_lab.jpg" alt="Bajo luz ultravioleta, la restauradora Isla examina un cuadro mientras su madre, la detective Fiona, la observa." loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:6px"/>
-        <img src="../assets/img/wffg_cliff.jpg" alt="Al amanecer en la costa escocesa, Callum espera junto a su Citroën DS, decidiendo si desaparecer." loading="lazy" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:6px"/>
+        <video class="loopv" muted loop playsinline preload="none" poster="../assets/video/loops/c_wffg_huutokauppa.jpg" aria-label="La investigadora de Interpol Elena Vega estudia un Vermeer recién aparecido en una subasta en Ámsterdam." style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:6px"><source src="../assets/video/loops/c_wffg_huutokauppa.mp4" type="video/mp4"/></video>
+        <video class="loopv" muted loop playsinline preload="none" poster="../assets/video/loops/c_wffg_lab.jpg" aria-label="Bajo luz ultravioleta, la restauradora Isla examina un cuadro mientras su madre, la detective Fiona, la observa." style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:6px"><source src="../assets/video/loops/c_wffg_lab.mp4" type="video/mp4"/></video>
+        <video class="loopv" muted loop playsinline preload="none" poster="../assets/video/loops/c_wffg_kallio.jpg" aria-label="Al amanecer en la costa escocesa, Callum espera junto a su Citroën DS, decidiendo si desaparecer." style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:6px"><source src="../assets/video/loops/c_wffg_kallio.mp4" type="video/mp4"/></video>
       </div>
     </div>
   </section>
@@ -170,5 +170,7 @@ window.addEventListener('scroll', () => {
   header.classList.toggle('scrolled', window.scrollY > 60);
 }, {passive: true});
 </script>
+<script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 </body>
 </html>
