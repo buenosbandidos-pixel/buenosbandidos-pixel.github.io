@@ -72,6 +72,21 @@
     </div>
   </section>
 
+  <!-- Moments-grid -->
+  <section class="section--tight reveal">
+    <div class="container">
+      <div class="kicker">Moments from the film</div>
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:20px">
+        <video class="loopv" muted loop playsinline preload="none" poster="assets/video/loops/m_dq_1740.jpg" style="width:100%;aspect-ratio:2.4/1;object-fit:cover;display:block;border-radius:6px"><source src="assets/video/loops/m_dq_1740.mp4" type="video/mp4"/></video>
+        <video class="loopv" muted loop playsinline preload="none" poster="assets/video/loops/m_dq_2760.jpg" style="width:100%;aspect-ratio:2.4/1;object-fit:cover;display:block;border-radius:6px"><source src="assets/video/loops/m_dq_2760.mp4" type="video/mp4"/></video>
+        <video class="loopv" muted loop playsinline preload="none" poster="assets/video/loops/m_dq_3660.jpg" style="width:100%;aspect-ratio:2.4/1;object-fit:cover;display:block;border-radius:6px"><source src="assets/video/loops/m_dq_3660.mp4" type="video/mp4"/></video>
+        <video class="loopv" muted loop playsinline preload="none" poster="assets/video/loops/m_dq_5400.jpg" style="width:100%;aspect-ratio:2.4/1;object-fit:cover;display:block;border-radius:6px"><source src="assets/video/loops/m_dq_5400.mp4" type="video/mp4"/></video>
+        <video class="loopv" muted loop playsinline preload="none" poster="assets/video/loops/m_dq_1320.jpg" style="width:100%;aspect-ratio:2.4/1;object-fit:cover;display:block;border-radius:6px"><source src="assets/video/loops/m_dq_1320.mp4" type="video/mp4"/></video>
+        <video class="loopv" muted loop playsinline preload="none" poster="assets/video/loops/m_dq_3600.jpg" style="width:100%;aspect-ratio:2.4/1;object-fit:cover;display:block;border-radius:6px"><source src="assets/video/loops/m_dq_3600.mp4" type="video/mp4"/></video>
+      </div>
+    </div>
+  </section>
+
   <!-- Stills -->
   <section class="section--tight reveal">
     <div class="container">
@@ -180,5 +195,7 @@ window.addEventListener('scroll', () => {
 </script>
 
 <div class="back-to-top-wrap"><a class="back-to-top" href="#top">Back to top</a></div>
+<script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 </body>
 </html>
