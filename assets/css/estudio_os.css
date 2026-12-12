@@ -110,3 +110,10 @@
   .est-os .site-header .brand-text{font-size:.95rem}
 }
 @media (max-width:760px){.est-os .site-header .os-menu-nav a{display:block!important}}
+/* chat (La Bandida) more visible on black (Juha 13.12.) */
+body.est-os .clac-fab{width:64px!important;height:64px!important;position:relative;box-shadow:0 0 0 3px #E8432E,0 8px 26px rgba(232,67,46,.45)!important;animation:estPulse 2.8s ease-in-out infinite}
+@keyframes estPulse{0%,100%{box-shadow:0 0 0 3px #E8432E,0 0 0 0 rgba(232,67,46,.5)}60%{box-shadow:0 0 0 3px #E8432E,0 0 0 14px rgba(232,67,46,0)}}
+body.est-os .clac-fab::after{content:"Ask La Bandida";position:absolute;right:76px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#F5F1E8;color:#0A0A09;font-family:'IBM Plex Mono',Menlo,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.45);pointer-events:none}
+html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
+@media (max-width:760px){body.est-os .clac-fab::after{display:none}}
+@media (prefers-reduced-motion:reduce){body.est-os .clac-fab{animation:none}}
