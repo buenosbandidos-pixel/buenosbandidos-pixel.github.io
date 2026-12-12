@@ -42,7 +42,7 @@
 <main>
 
   <figure class="fullbleed" style="margin:0; padding-top:clamp(88px,10vh,120px)">
-    <img src="assets/img/surfer_key.jpg" alt="Emma with an oversized backpack on a wooden jetty in Thailand, her sister Glòria sitting behind her." style="aspect-ratio:16/9; object-fit:cover; object-position:70% center"/>
+    <video autoplay muted loop playsinline poster="assets/img/surfer_hero_poster.jpg" aria-label="Emma with an oversized backpack on a wooden jetty in Thailand, her sister Glòria sitting behind her." style="width:100%;display:block;aspect-ratio:16/9; object-fit:cover; object-position:70% center"><source src="assets/video/surfer_hero.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:12px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Concept art</p>
@@ -62,7 +62,7 @@
   </section>
 
   <figure class="fullbleed fullbleed--cinematic reveal" style="margin-bottom:0">
-    <img src="assets/img/surfer_salon.jpg" alt="Glòria cuts a man's hair outside a stilt house while villagers and Emma watch and laugh." loading="lazy" style="aspect-ratio:2/1; object-position:center 40%"/>
+    <video class="loopv" muted loop playsinline preload="none" poster="assets/video/loops/c_surfer_syntymapaiva.jpg" aria-label="Glòria cuts a man's hair outside a stilt house while villagers and Emma watch and laugh." style="width:100%;display:block;object-fit:cover;aspect-ratio:2/1; object-position:center 40%"><source src="assets/video/loops/c_surfer_syntymapaiva.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:10px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Concept art</p>
@@ -75,7 +75,7 @@
   </section>
 
   <figure class="fullbleed fullbleed--cinematic reveal" style="margin-bottom:0">
-    <img src="assets/img/surfer_ferry.jpg" alt="Emma and Glòria on a crowded island ferry." loading="lazy" style="aspect-ratio:2/1; object-position:center 35%"/>
+    <video class="loopv" muted loop playsinline preload="none" poster="assets/video/loops/c_surfer_lautta.jpg" aria-label="Emma and Glòria on a crowded island ferry." style="width:100%;display:block;object-fit:cover;aspect-ratio:2/1; object-position:center 35%"><source src="assets/video/loops/c_surfer_lautta.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:10px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Concept art</p>
@@ -138,5 +138,7 @@ window.addEventListener('scroll', () => {
   header.classList.toggle('scrolled', window.scrollY > 60);
 }, {passive: true});
 </script>
+<script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 </body>
 </html>
