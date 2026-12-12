@@ -653,83 +653,84 @@ a.project-title:hover{color:var(--accent)}
   .footer .smallnav{flex-wrap:wrap; row-gap:8px}
 }
 
-/* ─── project slate: image cards (draft 12/2026) ─── */
+/* ─── project slate: editorial rows, one project per row (draft 12/2026) ─── */
 .slate-group{
-  font-family:var(--sans, inherit);
-  font-size:11px;
-  font-weight:500;
-  letter-spacing:.22em;
-  text-transform:uppercase;
+  font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;
   color:var(--muted);
-  margin:clamp(40px,6vw,72px) 0 20px;
-  padding-bottom:12px;
-  border-bottom:1px solid rgba(240,236,228,.08);
+  margin:clamp(64px,9vw,120px) 0 0;
 }
 .slate-group:first-child{margin-top:0}
-.slate{
-  list-style:none;
-  margin:0;
-  padding:0;
-  display:grid;
-  grid-template-columns:repeat(2, minmax(0,1fr));
-  gap:clamp(32px,4vw,56px) clamp(24px,3vw,40px);
+.slate{list-style:none;margin:0;padding:0;counter-reset:slate}
+.slate-card{
+  counter-increment:slate;
+  padding:clamp(36px,5vw,64px) 0;
+  border-bottom:1px solid rgba(240,236,228,.08);
 }
 .slate-media{
   display:block;
-  aspect-ratio:16/9;
+  aspect-ratio:2.39/1;
   overflow:hidden;
-  border-radius:var(--radius, 2px);
   background:#141311;
 }
 .slate-media img{
   width:100%;height:100%;object-fit:cover;display:block;
-  transition:transform .8s cubic-bezier(.2,.7,.2,1), opacity .3s;
+  filter:saturate(.9);
+  transition:transform 1.2s cubic-bezier(.2,.7,.2,1), filter .6s;
 }
-a.slate-media:hover img{transform:scale(1.035)}
+a.slate-media:hover img{transform:scale(1.025);filter:saturate(1)}
 .slate-media--type{
-  display:flex;align-items:flex-end;
-  padding:clamp(18px,2.4vw,28px);
-  background:
-    radial-gradient(120% 90% at 85% 0%, rgba(201,169,110,.14), transparent 60%),
-    linear-gradient(160deg, #1a1916 0%, #0e0d0c 100%);
-  border:1px solid rgba(240,236,228,.06);
+  aspect-ratio:auto;
+  background:none;
+  padding:0;
 }
 .slate-type{
-  font-family:var(--serif);
-  font-style:italic;
-  font-size:clamp(20px,2.2vw,28px);
-  line-height:1.2;
-  color:rgba(240,236,228,.6);
+  display:block;
+  font-family:var(--serif);font-style:italic;
+  font-size:clamp(15px,1.4vw,18px);
+  color:var(--accent);
+  letter-spacing:.02em;
 }
-.slate-body{padding-top:18px}
+.slate-body{
+  display:grid;
+  grid-template-columns:minmax(0,5fr) minmax(0,4fr);
+  gap:8px clamp(32px,5vw,80px);
+  padding-top:clamp(20px,2.6vw,32px);
+}
+.slate-media--type + .slate-body{padding-top:6px}
 .slate-kicker{
-  display:flex;flex-wrap:wrap;align-items:center;gap:10px;
-  font-size:12px;letter-spacing:.06em;color:var(--muted);
-  margin-bottom:10px;
+  grid-column:1 / -1;
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:14px;
+  font-size:12px;letter-spacing:.08em;color:var(--muted);
+}
+.slate-kicker::before{
+  content:counter(slate, decimal-leading-zero);
+  font-family:var(--serif);font-size:15px;color:var(--accent);letter-spacing:0;
 }
 .pill{
-  display:inline-block;
-  font-size:10px;letter-spacing:.16em;text-transform:uppercase;
-  padding:4px 9px;border-radius:999px;
-  border:1px solid rgba(240,236,228,.18);color:var(--fg);
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg);
 }
-.pill--done{border-color:var(--accent, #c9a96e);color:var(--accent, #c9a96e)}
+.pill--done{color:var(--accent)}
 .slate-title{
+  grid-column:1;grid-row:span 2;
   display:block;
   font-family:var(--serif);
-  font-size:clamp(26px,2.6vw,34px);
+  font-size:clamp(34px,4.6vw,64px);
   font-weight:400;
   color:var(--fg);
-  line-height:1.15;
-  margin-bottom:10px;
+  line-height:1.02;
+  letter-spacing:-.01em;
+  text-decoration:none;
   transition:color .3s;
 }
 a.slate-title:hover{color:var(--accent)}
-.slate-title .wt{opacity:.6;font-size:.7em}
-.slate-log{color:rgba(240,236,228,.78);font-size:15px;line-height:1.65;margin:0 0 8px}
+.slate-title .wt{opacity:.5;font-size:.45em;letter-spacing:0}
+.slate-log,.slate-extra{grid-column:2}
+.slate-log{color:rgba(240,236,228,.82);font-size:16px;line-height:1.65;margin:6px 0 0;align-self:start}
 .slate-extra{color:var(--muted);font-size:13px;line-height:1.6;margin:0}
 @media(max-width:768px){
-  .slate{grid-template-columns:1fr}
+  .slate-body{grid-template-columns:1fr}
+  .slate-title,.slate-log,.slate-extra{grid-column:1}
+  .slate-media{aspect-ratio:16/9}
 }
 
 /* ─── hero actions (draft 12/2026) ─── */
