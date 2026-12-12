@@ -126,3 +126,8 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 .est-strip-row>div{animation-duration:22s!important}
 .est-os{overflow-x:clip}.est-os main,.est-os .est-brand,.est-os .est-strip{overflow-x:clip}
 .vplay[hidden]{display:none}
+/* work samples: silent preview loops; play button smaller in the corner while previewing */
+.est-os #trabajos .vwrap .vplay::after{left:auto!important;top:auto!important;right:12px;bottom:12px;margin:0!important;width:44px!important;height:44px!important;background-size:18px!important}
+.est-os #trabajos .vpost{overflow:hidden}
+.est-os #trabajos .vpost .vpost-prev{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.est-os #trabajos .vpost::after{z-index:2;left:auto!important;top:auto!important;right:12px;bottom:12px;margin:0!important;width:44px!important;height:44px!important;background-size:18px!important}
