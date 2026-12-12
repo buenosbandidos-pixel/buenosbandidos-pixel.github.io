@@ -905,3 +905,18 @@ a.os-card-m:hover video{transform:scale(1.04)}
 .os-brand{isolation:isolate}
 .os-brand-band video{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.9)}
 .os-brand-band::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0a0a09 0%,transparent 30%,transparent 70%,#0a0a09 100%)}
+
+/* ─── project pages in the homepage style (draft 12/2026) ─── */
+.os-proj{--accent:#7F92FF}
+.os-proj .kicker,.os-proj .section-title,.os-proj .slate-group{font-family:var(--mono);letter-spacing:.14em;color:var(--cobalt-hi)}
+.os-proj h1,.os-proj .h1{font-family:var(--display)!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.005em;line-height:.95!important;font-size:clamp(44px,7vw,104px)!important;color:#fff}
+.os-proj .project-hero-content .h1{font-size:clamp(52px,8.5vw,128px)!important}
+.os-proj .slate-title{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.95}
+.os-proj .statement{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(30px,4.6vw,64px);line-height:1.02;color:#fff;max-width:1000px}
+.os-proj .statement em{font-style:normal;color:var(--cobalt-hi)}
+.os-proj .status,.os-proj .slate-kicker,.os-proj .slate-extra{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em}
+.os-proj .status{color:rgba(240,236,228,.6)}
+.os-proj .pill,.os-proj .pill--done{font-family:var(--mono);color:var(--cobalt-hi)}
+.os-proj .body-text strong{color:#fff;font-weight:500}
+.os-proj .hr{background:rgba(127,146,255,.18)}
+.os-proj a:not(.os-btn):not(.brand):not(.slate-media):not(.slate-title):hover{color:var(--cobalt-hi)}
