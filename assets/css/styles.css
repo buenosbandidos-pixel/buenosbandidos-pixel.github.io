@@ -920,3 +920,10 @@ a.os-card-m:hover video{transform:scale(1.04)}
 .os-proj .body-text strong{color:#fff;font-weight:500}
 .os-proj .hr{background:rgba(127,146,255,.18)}
 .os-proj a:not(.os-btn):not(.brand):not(.slate-media):not(.slate-title):hover{color:var(--cobalt-hi)}
+/* fact grid (Offscreen-style) */
+.factg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(127,146,255,.22);border-bottom:1px solid rgba(127,146,255,.22)}
+.factg-cell{padding:22px 18px 22px 0}
+.factg-cell+.factg-cell{padding-left:18px;border-left:1px solid rgba(240,236,228,.07)}
+.factg-k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(240,236,228,.45);margin-bottom:10px}
+.factg-v{font-family:var(--display);font-size:clamp(20px,2vw,28px);line-height:1.05;text-transform:uppercase;color:#fff}
+@media (max-width:760px){.factg{grid-template-columns:repeat(2,minmax(0,1fr))}.factg-cell:nth-child(3){padding-left:0;border-left:0}.factg-cell:nth-child(n+3){border-top:1px solid rgba(240,236,228,.07)}}
