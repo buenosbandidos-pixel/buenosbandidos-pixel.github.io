@@ -42,7 +42,7 @@
 <main>
 
   <figure class="fullbleed" style="margin:0; padding-top:clamp(88px,10vh,120px)">
-    <img src="../assets/img/tropic_harbour.jpg" alt="Una detective en un muelle de contenedores con niebla, de noche." style="aspect-ratio:16/9; object-fit:cover; object-position:60% center"/>
+    <video autoplay muted loop playsinline poster="../assets/img/tropic_hero_poster.jpg" aria-label="Una detective en un muelle de contenedores con niebla, de noche." style="width:100%;display:block;aspect-ratio:16/9; object-fit:cover; object-position:60% center"><source src="../assets/video/tropic_hero.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:12px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Imagen de ambiente</p>
@@ -62,7 +62,7 @@
   </section>
 
   <figure class="fullbleed fullbleed--cinematic reveal" style="margin-bottom:0">
-    <img src="../assets/img/tropic_sacristy.jpg" alt="Una cena del c&aacute;rtel en la sacrist&iacute;a de una iglesia, una mesera sirve." loading="lazy" style="aspect-ratio:2/1; object-position:center 45%"/>
+    <video class="loopv" muted loop playsinline preload="none" poster="../assets/video/loops/c_tropic_sakaristo.jpg" aria-label="Una cena del c&aacute;rtel en la sacrist&iacute;a de una iglesia, una mesera sirve." style="width:100%;display:block;object-fit:cover;aspect-ratio:2/1; object-position:center 45%"><source src="../assets/video/loops/c_tropic_sakaristo.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:10px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Imagen de ambiente</p>
@@ -75,14 +75,14 @@
   </section>
 
   <figure class="fullbleed fullbleed--cinematic reveal" style="margin-bottom:0">
-    <img src="../assets/img/tropic_interview.jpg" alt="El abogado y la detective hablan con caf&eacute; en una sala de la polic&iacute;a." loading="lazy" style="aspect-ratio:2/1; object-position:center 50%"/>
+    <video class="loopv" muted loop playsinline preload="none" poster="../assets/video/loops/c_tropic_kuulustelu.jpg" aria-label="El abogado y la detective hablan con caf&eacute; en una sala de la polic&iacute;a." style="width:100%;display:block;object-fit:cover;aspect-ratio:2/1; object-position:center 50%"><source src="../assets/video/loops/c_tropic_kuulustelu.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:10px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Imagen de ambiente</p>
   </div>
 
   <figure class="fullbleed fullbleed--cinematic reveal" style="margin-bottom:0">
-    <img src="../assets/img/tropic_gate.jpg" alt="El abogado y la detective esperan juntos en la puerta de embarque." loading="lazy" style="aspect-ratio:2/1; object-position:center 55%"/>
+    <video class="loopv" muted loop playsinline preload="none" poster="../assets/video/loops/c_tropic_lentokentta.jpg" aria-label="El abogado y la detective esperan juntos en la puerta de embarque." style="width:100%;display:block;object-fit:cover;aspect-ratio:2/1; object-position:center 55%"><source src="../assets/video/loops/c_tropic_lentokentta.mp4" type="video/mp4"/></video>
   </figure>
   <div class="container" style="padding-top:10px">
     <p style="margin:0; text-align:right; color:var(--muted); font-size:11px; letter-spacing:.2em; text-transform:uppercase">Imagen de ambiente</p>
@@ -145,5 +145,7 @@ window.addEventListener('scroll', () => {
   header.classList.toggle('scrolled', window.scrollY > 60);
 }, {passive: true});
 </script>
+<script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 </body>
 </html>
