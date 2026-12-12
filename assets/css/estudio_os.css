@@ -121,3 +121,5 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 .est-strip-row{margin-top:clamp(20px,3vh,32px)}
 .est-strip-row video{height:clamp(200px,24vw,320px)!important;aspect-ratio:4/5!important;object-fit:cover;border-radius:0!important;display:block}
 .est-strip-row>div{animation-duration:60s!important}
+/* show the whole frame of each ad (Juha 13.12.) – natural aspect, same height */
+.est-strip-row video{aspect-ratio:auto!important;width:auto!important;height:clamp(220px,26vw,340px)!important;object-fit:contain!important;background:#000}
