@@ -866,8 +866,8 @@ a.os-card-m:hover img{transform:scale(1.04)}
 .os-feat-i{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(240,236,228,.6);margin:0 0 14px}
 .os-feat-p{margin:0;font-size:16px;line-height:1.7;color:rgba(240,236,228,.86)}
 .os-feat-img{display:block;aspect-ratio:16/9;overflow:hidden;border-radius:10px}
-.os-feat-img img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
-.os-feat-img:hover img{transform:scale(1.04)}
+.os-feat-img img,.os-feat-img video{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.os-feat-img:hover img,.os-feat-img:hover video{transform:scale(1.04)}
 .os-center{text-align:center;margin-top:clamp(36px,6vh,64px)}
 .os-person{margin:0}
 .os-person-i{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:10px}
