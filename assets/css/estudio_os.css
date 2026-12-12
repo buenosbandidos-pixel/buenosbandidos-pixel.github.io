@@ -146,3 +146,5 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 .est-os #trabajos .reel .frame:hover{transform:translateZ(0)!important}
 /* smooth motion: moving strip shows posters; hovering a card pauses the strip and plays that card's preview */
 .est-os #trabajos .reel-track video,.est-os #trabajos .reel-track .frame{transform:none!important}
+/* Gemini 13.12.: text judder from sub-pixel font snapping in a moving layer → let the layer move as one bitmap */
+.est-os #trabajos .reel-track{filter:blur(0);-webkit-font-smoothing:antialiased;transform-style:preserve-3d}
