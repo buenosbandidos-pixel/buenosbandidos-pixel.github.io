@@ -7,7 +7,7 @@
   <meta name="description" content="Buenos Bandidos — international film production company based in Barcelona. Co-productions, development, packaging and financing."/>
   <link rel="icon" href="assets/img/logo.svg?v=2" type="image/svg+xml"/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap"/>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261212s"/>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261212v"/>
 <!-- Google Analytics -->
 <script data-goatcounter="https://buenosbandidos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="alternate" hreflang="en" href="https://buenosbandidos.com/industry.html"/>
@@ -38,7 +38,9 @@
       <a href="contact.html">Contact</a>
       <a class="lang" href="es/industry.html">ES</a>
     </nav>
+    <button class="os-menu-btn" type="button" aria-expanded="false" aria-controls="os-menu" data-open="Menu" data-close="Close">Menu</button>
   </div>
+  <div class="os-menu" id="os-menu" hidden><nav class="os-menu-nav" aria-label="Menu"><a href="projects.html">Projects</a><a class="active" href="industry.html">Industry</a><a href="estudio.html">Estudio</a><a href="contact.html">Contact</a></nav><div class="os-menu-f"><a class="os-menu-lang" href="es/industry.html">Espa&ntilde;ol</a><a href="mailto:info@buenosbandidos.com">info@buenosbandidos.com</a><a href="tel:+34634091789">+34 634 091 789</a></div></div>
 </header>
 
 <main>
@@ -121,5 +123,6 @@ window.addEventListener('scroll', () => {
   header.classList.toggle('scrolled', window.scrollY > 60);
 }, {passive: true});
 </script>
+<script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
 </body>
 </html>

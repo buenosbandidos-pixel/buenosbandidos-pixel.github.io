@@ -7,7 +7,7 @@
 <title>Buenos Bandidos — Proyectos</title>
 <meta content="Proyectos seleccionados de Buenos Bandidos, productora cinematográfica internacional con sede en Barcelona." name="description"/>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap"/>
-<link href="../assets/css/styles.css?v=20261212s" rel="stylesheet"/>
+<link href="../assets/css/styles.css?v=20261212v" rel="stylesheet"/>
 <!-- Google Analytics -->
 <script data-goatcounter="https://buenosbandidos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="alternate" hreflang="en" href="https://buenosbandidos.com/projects.html"/>
@@ -37,7 +37,9 @@
 <a href="contact.html">Contacto</a>
 <a class="lang" href="../projects.html">EN</a>
 </nav>
+<button class="os-menu-btn" type="button" aria-expanded="false" aria-controls="os-menu" data-open="Menú" data-close="Cerrar">Men&uacute;</button>
 </div>
+<div class="os-menu" id="os-menu" hidden><nav class="os-menu-nav" aria-label="Men&uacute;"><a class="active" href="projects.html">Proyectos</a><a href="industry.html">Industria</a><a href="estudio.html">Estudio</a><a href="contact.html">Contacto</a></nav><div class="os-menu-f"><a class="os-menu-lang" href="../projects.html">English</a><a href="mailto:info@buenosbandidos.com">info@buenosbandidos.com</a><a href="tel:+34634091789">+34 634 091 789</a></div></div>
 </header>
 <main>
 <header class="pagehead">
@@ -126,5 +128,6 @@
     <div class="os-foot-word" aria-hidden="true"><span>Buenos</span><em>Bandidos</em></div>
     <div class="container os-foot-b"><span>&copy; 2026 Buenos Bandidos Producci&oacute;n, S.L.</span><span>Barcelona &middot; Helsinki</span></div>
   </footer>
-<div class="back-to-top-wrap"><a class="back-to-top" href="#top">Volver arriba</a></div></body>
+<div class="back-to-top-wrap"><a class="back-to-top" href="#top">Volver arriba</a></div><script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
+</body>
 </html>

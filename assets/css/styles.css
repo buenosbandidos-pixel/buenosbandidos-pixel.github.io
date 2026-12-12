@@ -988,3 +988,28 @@ a.os-card-m:hover video{transform:scale(1.04)}
 .os-foot-word span{color:#f0ece4}.os-foot-word em{font-style:normal;color:var(--cobalt)}
 .os-foot-b{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(240,236,228,.5)}
 @media (max-width:700px){.os-foot-g{grid-template-columns:1fr 1fr}.os-foot-g>div:last-child{grid-column:1/-1}}
+/* mobile menu */
+.os-menu-btn{display:none}
+.os-menu{display:none}
+@media (max-width:760px){
+  .site-header nav:not(.os-menu-nav){display:none}
+  .os-menu-btn{display:inline-flex;align-items:center;margin-left:auto;padding:9px 18px;border-radius:999px;border:1px solid rgba(240,236,228,.35);background:transparent;color:#fff;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;position:relative;z-index:60}
+  .os-menu-btn[aria-expanded="true"]{background:var(--cobalt);border-color:var(--cobalt)}
+  .os-menu{display:flex;flex-direction:column;justify-content:space-between;position:fixed;inset:0;z-index:55;background:#0a0a09;padding:110px 22px 34px}
+  .os-menu[hidden]{display:none}
+  .os-menu-nav{display:flex;flex-direction:column;gap:6px}
+  .os-menu-nav a{font-family:var(--display);text-transform:uppercase;font-size:clamp(44px,13vw,64px);line-height:1;color:#fff;text-decoration:none}
+  .os-menu-nav a[aria-current],.os-menu-nav a.active,.os-menu-nav a:hover{color:var(--cobalt-hi)}
+  .os-menu-f{display:flex;flex-direction:column;gap:10px;border-top:1px solid rgba(127,146,255,.25);padding-top:18px}
+  .os-menu-f a{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:rgba(240,236,228,.75);text-decoration:none}
+  .os-menu-f .os-menu-lang{color:var(--cobalt-hi)}
+  html.os-menu-open{overflow:hidden}
+  .site-header .container{display:flex;align-items:center}
+}
+@media (max-width:760px){
+  .os-menu-nav{align-items:flex-start}
+  .site-header .os-menu-nav a{letter-spacing:.005em!important;padding:0!important;margin:0!important;text-align:left;border:0!important;opacity:1}
+  .site-header .os-menu-nav a::after,.site-header .os-menu-nav a::before{display:none!important}
+  .site-header .os-menu-f a{letter-spacing:.1em!important;padding:0!important;margin:0!important}
+  .site-header .brand{position:relative;z-index:60}
+}
