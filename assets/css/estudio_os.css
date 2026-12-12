@@ -133,15 +133,23 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 .est-os #trabajos .vpost::after{z-index:2;left:auto!important;top:auto!important;right:12px;bottom:12px;margin:0!important;width:44px!important;height:44px!important;background-size:18px!important}
 .est-os #trabajos .reel-grid{scroll-behavior:smooth;scrollbar-width:none}
 .est-os #trabajos .reel-grid::-webkit-scrollbar{display:none}
-/* work samples: same technique as the smooth bottom strip – compositor CSS animation, no moving text */
-.est-os #trabajos .reel-grid{display:block!important;overflow:hidden!important;scroll-snap-type:none!important;margin-right:0!important}
-.est-os #trabajos .reel-track{display:flex;gap:16px;padding-right:16px;width:max-content;animation:estMarq 40s linear infinite}
-@keyframes estMarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.est-os #trabajos .reel-grid.is-held .reel-track{animation-play-state:paused}
-.est-os #trabajos .reel{position:relative;flex:0 0 clamp(220px,22vw,300px)!important}
-.est-os #trabajos .reel>.card-k,.est-os #trabajos .reel>.card-t,.est-os #trabajos .reel>.card-s{position:absolute;left:14px;right:14px;z-index:3;pointer-events:none;opacity:0;transition:opacity .25s}
-.est-os #trabajos .reel>.card-k{top:14px}.est-os #trabajos .reel>.card-t{top:32px;font-size:clamp(24px,2.4vw,34px)!important;text-shadow:0 2px 14px rgba(0,0,0,.7)}.est-os #trabajos .reel>.card-s{top:auto;bottom:-4px;display:none}
-.est-os #trabajos .reel:hover>.card-k,.est-os #trabajos .reel:hover>.card-t{opacity:1}
-.est-os #trabajos .reel>.frame{margin-bottom:0!important}
-@media (hover:none){.est-os #trabajos .reel>.card-t{opacity:1;top:auto;bottom:64px}}
-@media (prefers-reduced-motion:reduce){.est-os #trabajos .reel-track{animation:none}.est-os #trabajos .reel-grid{overflow-x:auto!important}}
+/* work samples = same component as the smooth bottom strip (.os-strip-row), tiles open a player overlay */
+.est-samples{margin-top:clamp(20px,3vh,32px)}
+.est-samples>div{animation:osmarq 48s linear infinite!important;gap:16px}
+.est-samples.is-held>div{animation-play-state:paused}
+.est-tile{position:relative;display:block;flex:none;height:clamp(300px,34vw,460px);aspect-ratio:9/16;padding:0;border:0;background:#111;cursor:pointer;color:#fff;text-align:left;overflow:hidden}
+.est-tile video,.est-tile img{width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:cover;display:block;border-radius:0!important}
+.est-tile-t{position:absolute;left:12px;right:12px;bottom:14px;font-family:var(--display);text-transform:uppercase;font-size:clamp(20px,1.8vw,28px);line-height:1;text-shadow:0 2px 14px rgba(0,0,0,.75);opacity:0;transition:opacity .25s}
+.est-tile-t small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--blue-hi);margin-bottom:6px;text-shadow:none}
+.est-tile:hover .est-tile-t,.est-tile:focus-visible .est-tile-t{opacity:1}
+.est-tile::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 45%);opacity:0;transition:opacity .25s;pointer-events:none}
+.est-tile:hover::after{opacity:1}
+.est-tile-p{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;background:rgba(10,10,9,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/16px no-repeat;border:1px solid rgba(255,255,255,.5)}
+@media (hover:none){.est-tile-t{opacity:1}.est-tile::after{opacity:1}}
+.est-modal{position:fixed;inset:0;z-index:200;background:rgba(5,5,5,.92);display:flex;align-items:center;justify-content:center;padding:4vh 4vw}
+.est-modal[hidden]{display:none}
+.est-modal-box{height:88vh;max-width:92vw;aspect-ratio:9/16;display:flex}
+.est-modal-box video,.est-modal-box iframe{width:100%;height:100%;border:0;background:#000}
+.est-modal-x{position:absolute;top:18px;right:22px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(10,10,9,.6);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+html.est-modal-open{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.est-samples>div{animation:none!important}.est-samples{overflow-x:auto}}
