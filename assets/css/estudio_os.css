@@ -69,3 +69,20 @@
   .est-clock{display:none}
   .est-word{font-size:17vw}
 }
+/* more blue (Juha 13.12.): alternate red/blue accents, blue for structure, red for actions */
+.est-os{--blue:#2340E8;--blue-hi:#4D66FF}
+.est-os .os-bar-r{color:var(--blue-hi)}
+.est-os .os-bar{border-top-color:rgba(77,102,255,.35)}
+.est-os main>section:nth-of-type(even) .est-h em{color:var(--blue-hi)}
+.est-os #caso .svc::before,.est-os .steps li::before{color:var(--blue-hi)}
+.est-os .team>div:nth-child(2) .name{color:var(--blue-hi)}
+.est-os .os-clock-dot{background:var(--blue-hi)}
+.est-os .est-hero::after{background:linear-gradient(0deg,rgba(10,10,9,.95) 0%,rgba(10,10,9,.5) 45%,rgba(35,64,232,.35) 100%)!important}
+.est-brand{position:relative}
+.est-os .showreel{outline:4px solid var(--blue);outline-offset:0;border-radius:10px}
+.est-strip .os-strip-word{-webkit-text-stroke:1px rgba(77,102,255,.75)}
+.est-os .os-foot{border-top-color:rgba(77,102,255,.35)}
+.est-os .os-foot-h{color:var(--blue-hi)}
+.est-os .card-k{color:var(--blue-hi)}
+.est-os .case-dl dt{color:var(--blue-hi)}
+.est-os .ia-note b{color:var(--blue-hi)}
