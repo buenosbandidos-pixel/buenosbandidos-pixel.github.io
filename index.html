@@ -67,33 +67,42 @@
   <section class="section reveal">
     <div class="container">
       <h2 class="section-title">Selected Projects</h2>
-      <ul class="projects projects--visual" aria-label="Selected projects">
-        <li>
-          <a href="don-quijote.html" class="project-thumb"><img src="assets/img/dq_bench.jpg" alt="Don Quijote de Barcelona"/></a>
-          <div>
-            <a class="project-title" href="don-quijote.html">Don Quijote de Barcelona</a>
-            <span class="project-meta">Feature film &middot; completed &middot; seeking Spanish distribution &amp; festival launch</span>
-          </div>
-        </li>
-        <li>
-          <a href="alma-de-sant-pere.html" class="project-thumb"><img src="assets/img/alma_backdrop.jpg" alt="Alma de Sant Pere"/></a>
-          <div>
-            <a class="project-title" href="alma-de-sant-pere.html">Alma de Sant Pere</a>
-            <span class="project-meta">Feature film &middot; completed &middot; available on Amazon Prime Video &amp; Apple TV</span>
-          </div>
-        </li>
-        <li>
-          <div>
-            <span class="project-title">The Tropic of Morality</span>
-            <span class="project-meta">Series &middot; teaser in production / pending sale</span>
-          </div>
-        </li>
-        <li>
-          <div>
-            <span class="project-title">Searching for My Surfer Son</span>
-            <span class="project-meta">Feature &middot; development</span>
-          </div>
-        </li>
+      <ul class="slate slate--home" aria-label="Selected projects">
+      <li class="slate-card">
+        <a class="slate-media" href="don-quijote.html"><video class="loop-in-view" muted loop playsinline preload="none" poster="assets/img/dq_hero_poster.jpg"><source src="assets/video/dq_hero_1080.webm" type="video/webm"/><source src="assets/video/dq_hero_1080.mp4" type="video/mp4"/></video></a>
+        <div class="slate-body">
+          <div class="slate-kicker"><span class="pill pill--done">Completed</span>Feature Film &middot; 114' &middot; Drama &middot; 2026</div>
+          <a class="slate-title" href="don-quijote.html">Don Quijote de Barcelona</a>
+          <p class="slate-log">Two drifters form an unlikely friendship on the streets of Barcelona &mdash; held together by stubborn dignity, art and the small rituals that keep a person alive.</p>
+          <p class="slate-extra">Finnish theatrical release 24 July 2026. International premiere pending. Private screening available upon request.</p>
+        </div>
+      </li>
+      <li class="slate-card">
+        <a class="slate-media" href="alma-de-sant-pere.html"><video class="loop-in-view" muted loop playsinline preload="none" poster="assets/img/alma_hero_poster.jpg"><source src="assets/video/alma_hero_1080.webm" type="video/webm"/><source src="assets/video/alma_hero_1080.mp4" type="video/mp4"/></video></a>
+        <div class="slate-body">
+          <div class="slate-kicker"><span class="pill pill--done">Completed</span>Feature Film &middot; 96' &middot; Drama</div>
+          <a class="slate-title" href="alma-de-sant-pere.html">Alma de Sant Pere</a>
+          <p class="slate-log">A young entrepreneur in Barcelona buys an old building to turn into luxury apartments &mdash; and discovers what ambition costs when profit collides with conscience.</p>
+          <p class="slate-extra">Available on Amazon Prime Video and Apple TV. Festivals: Helsinki IFF, Goa IFF, Beijing IFF, Pune IFF.</p>
+        </div>
+      </li>
+      <li class="slate-card">
+        <a class="slate-media" href="the-tropic-of-morality.html"><img src="assets/img/tropic_harbour.jpg" alt="The Tropic of Morality" loading="lazy"/></a>
+        <div class="slate-body">
+          <div class="slate-kicker"><span class="pill pill--dev">In development</span>Series &middot; 6 &times; 60&prime; &middot; Drama</div>
+          <a class="slate-title" href="the-tropic-of-morality.html">The Tropic of Morality</a>
+          <p class="slate-log">A Montreal narcotics detective whose daughter vanished in Mexico pulls a cartel&rsquo;s Finnish-born lawyer out of the harbour. Now she has to go to Mexico as his business partner.</p>
+          <p class="slate-extra">Created and written by Jarmo Lampela. Mexico City, Sinaloa, Montreal. Seeking co-producers and financiers.</p>
+        </div>
+      </li>
+      <li class="slate-card">
+        <a class="slate-media" href="searching-for-my-surfer-son.html"><img src="assets/img/surfer_key.jpg" alt="Searching for My Surfer Son" loading="lazy"/></a>
+        <div class="slate-body">
+          <div class="slate-kicker"><span class="pill pill--dev">In development</span>Feature Film &middot; Comedy Drama</div>
+          <a class="slate-title" href="searching-for-my-surfer-son.html">Searching for My Surfer Son</a>
+          <p class="slate-log">Emma has never been anywhere. When her son is sentenced to 28 years in a Thai prison and refuses all help, she flies to the other side of the world with her sister, who is no better at travelling than she is.</p>
+        </div>
+      </li>
       </ul>
     </div>
   </section>
@@ -156,5 +165,6 @@ window.addEventListener('scroll', () => {
   header.classList.toggle('scrolled', window.scrollY > 60);
 }, {passive: true});
 </script>
+<script>/* loopInView */(function(){var v=document.querySelectorAll('video.loop-in-view');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';x.play().catch(function(){})}else{x.pause()}})},{threshold:.35});v.forEach(function(x){o.observe(x)})})();</script>
 </body>
 </html>

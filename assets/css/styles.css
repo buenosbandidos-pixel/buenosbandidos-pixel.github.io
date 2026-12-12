@@ -356,7 +356,7 @@ a.project-title:hover{color:var(--accent)}
   align-items:flex-end;
   overflow:hidden;
 }
-.project-hero img{
+.project-hero img,.project-hero video{
   position:absolute;
   inset:0;
   width:100%;
@@ -746,3 +746,9 @@ a.slate-title:hover{color:var(--accent)}
 .btn-play svg{width:12px;height:12px;fill:currentColor}
 .link-quiet{color:rgba(240,236,228,.75);text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid rgba(240,236,228,.3);padding-bottom:3px}
 .link-quiet:hover{color:var(--fg);border-color:var(--fg)}
+
+/* ─── living film pages (draft 12/2026) ─── */
+.project-hero{min-height:78vh}
+.slate-media video{width:100%;height:100%;object-fit:cover;display:block}
+.slate--home .slate-extra{display:none}
+@media(max-width:768px){.project-hero{min-height:56vh}}
