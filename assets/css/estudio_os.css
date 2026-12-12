@@ -135,7 +135,7 @@ html[lang="es"] body.est-os .clac-fab::after{content:"Pregunta a La Bandida"}
 .est-os #trabajos .reel-grid::-webkit-scrollbar{display:none}
 /* work samples = same component as the smooth bottom strip (.os-strip-row), tiles open a player overlay */
 .est-samples{margin-top:clamp(20px,3vh,32px)}
-.est-samples>div{animation:osmarq 48s linear infinite!important;gap:16px}
+.est-samples>div{animation:osmarq 30s linear infinite!important;gap:16px}
 .est-samples.is-held>div{animation-play-state:paused}
 .est-tile{position:relative;display:block;flex:none;height:clamp(300px,34vw,460px);aspect-ratio:9/16;padding:0;border:0;background:#111;cursor:pointer;color:#fff;text-align:left;overflow:hidden}
 .est-tile video,.est-tile img{width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:cover;display:block;border-radius:0!important}
