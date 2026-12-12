@@ -7,7 +7,7 @@
   <meta name="description" content="Buenos Bandidos — productora cinematográfica internacional con sede en Barcelona. Coproducciones, desarrollo, packaging y financiación."/>
   <link rel="icon" href="../assets/img/logo.svg?v=2" type="image/svg+xml"/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap"/>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261213a"/>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261213c"/>
 <!-- Google Analytics -->
 <script data-goatcounter="https://buenosbandidos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="alternate" hreflang="en" href="https://buenosbandidos.com/industry.html"/>
@@ -45,13 +45,18 @@
 
 <main>
 
-  <section class="industry-intro reveal">
-    <div class="container narrow">
-      <h1>Industria</h1>
-      <p>Buenos Bandidos Producción es una productora cinematográfica internacional con sede en Barcelona. Desarrollamos, empaquetamos y producimos largometrajes y series en colaboración con socios europeos e internacionales.</p>
-      <p><a class="btn-profile" href="../assets/pdf/Buenos_Bandidos_Company_Profile_2026.pdf?v=2" download style="display:inline-block;margin-top:6px;padding:10px 22px;border:1px solid var(--cobalt-hi);color:var(--cobalt-hi);text-decoration:none;letter-spacing:.08em;font-size:.85rem;text-transform:uppercase">Descargar Company Profile (PDF)</a></p>
+  <section class="os-phero">
+    <video class="os-phero-v loopv" muted loop playsinline preload="auto" poster="../assets/img/bb_montage_poster.jpg" aria-hidden="true"><source media="(max-width:760px)" src="../assets/video/bb_montage_m.mp4?v=1" type="video/mp4"/><source src="../assets/video/bb_montage.mp4?v=1" type="video/mp4"/></video>
+    <div class="os-phero-c container">
+      <div class="os-kick">Buenos Bandidos &middot; Barcelona</div>
+      <h1 class="os-phero-t">Industria</h1>
+      <p class="os-phero-l">Buenos Bandidos Producción es una productora cinematográfica internacional con sede en Barcelona. Desarrollamos, empaquetamos y producimos largometrajes y series en colaboración con socios europeos e internacionales.</p>
+      <a class="os-btn" href="../assets/pdf/Buenos_Bandidos_Company_Profile_2026.pdf?v=2" download><span class="os-btn-dot"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2l7 4-7 4z"/></svg></span>Descargar Company Profile (PDF)</a>
     </div>
+    <div class="os-clock os-phero-clock" aria-hidden="true"><span class="os-clock-dot"></span>BARCELONA <i>//</i> <b class="os-time">--:--:--</b></div>
   </section>
+
+  <section class="os-sec os-sec--stats"><div class="container"><div class="os-stats"><div><b>02</b><span>Largometrajes terminados</span></div><div><b>04</b><span>En desarrollo</span></div><div><b>05</b><span>Selecciones en festivales</span></div><div><b>02</b><span>Pa&iacute;ses: Finlandia y Espa&ntilde;a</span></div></div></div></section>
 
   <section class="os-sec">
     <div class="container">
@@ -124,5 +129,8 @@ window.addEventListener('scroll', () => {
 }, {passive: true});
 </script>
 <script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
+<script>/* osClock */(function(){function t(){var s=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour12:false});document.querySelectorAll('.os-time').forEach(function(e){e.textContent=s})}t();setInterval(t,1000)})();</script>
+<script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 </body>
 </html>

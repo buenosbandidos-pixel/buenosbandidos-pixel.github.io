@@ -7,7 +7,7 @@
   <meta name="description" content="Contacto Buenos Bandidos — producción cinematográfica internacional, Barcelona."/>
   <link rel="icon" href="../assets/img/logo.svg?v=2" type="image/svg+xml"/>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap"/>
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261213a"/>
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261213c"/>
 <!-- Google Analytics -->
 <script data-goatcounter="https://buenosbandidos.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="alternate" hreflang="en" href="https://buenosbandidos.com/contact.html"/>
@@ -45,18 +45,18 @@
 
 <main>
 
-  <section class="contact-intro reveal">
-    <div class="container narrow">
-      <h1>Contacto</h1>
-      <p>Estamos abiertos a coproducciones, alianzas de desarrollo y conversaciones de financiación con agentes de ventas y distribuidores.</p>
+  <section class="os-phero">
+    <video class="os-phero-v loopv" muted loop playsinline preload="auto" poster="../assets/img/bb_montage_poster.jpg" aria-hidden="true"><source media="(max-width:760px)" src="../assets/video/bb_montage_m.mp4?v=1" type="video/mp4"/><source src="../assets/video/bb_montage.mp4?v=1" type="video/mp4"/></video>
+    <div class="os-phero-c container">
+      <div class="os-kick">Buenos Bandidos &middot; Barcelona</div>
+      <h1 class="os-phero-t">Contacto</h1>
+      <p class="os-phero-l">Estamos abiertos a coproducciones, alianzas de desarrollo y conversaciones de financiación con agentes de ventas y distribuidores.</p>
+      <a class="os-phero-mail" href="mailto:info@buenosbandidos.com">info@buenosbandidos.com</a>
     </div>
+    <div class="os-clock os-phero-clock" aria-hidden="true"><span class="os-clock-dot"></span>BARCELONA <i>//</i> <b class="os-time">--:--:--</b></div>
   </section>
 
-  <section class="contact-hero reveal">
-    <div class="container">
-      <img class="contact-hero-img" src="../assets/img/dq_contact.jpg" alt="Don Quijote de Barcelona — still"/>
-    </div>
-  </section>
+  <section class="os-sec os-sec--tiles"><div class="container"><div class="os-open-g"><a class="os-open-b os-tile" href="mailto:info@buenosbandidos.com?subject=Coproduccion"><span>01</span><p>Coproducci&oacute;n y financiaci&oacute;n</p><i>info@buenosbandidos.com &rarr;</i></a><a class="os-open-b os-tile" href="mailto:info@buenosbandidos.com?subject=Ventas"><span>02</span><p>Ventas y distribuci&oacute;n</p><i>info@buenosbandidos.com &rarr;</i></a><a class="os-open-b os-tile" href="mailto:info@buenosbandidos.com?subject=Prensa"><span>03</span><p>Prensa y festivales</p><i>info@buenosbandidos.com &rarr;</i></a></div></div></section>
 
   <section class="contact-details reveal">
     <div class="container narrow">
@@ -104,5 +104,8 @@ window.addEventListener('scroll', () => {
 }, {passive: true});
 </script>
 <script>/* osMenu */(function(){var b=document.querySelector('.os-menu-btn'),m=document.getElementById('os-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',o);m.hidden=!o;document.documentElement.classList.toggle('os-menu-open',o);b.textContent=o?b.dataset.close:b.dataset.open}b.addEventListener('click',function(){set(m.hidden)});m.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false)})})();</script>
+<script>/* osClock */(function(){function t(){var s=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour12:false});document.querySelectorAll('.os-time').forEach(function(e){e.textContent=s})}t();setInterval(t,1000)})();</script>
+<script>/* loopV */(function(){var v=document.querySelectorAll('video.loopv');if(!('IntersectionObserver' in window)){v.forEach(function(x){x.preload='auto';x.play().catch(function(){})});return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){var x=e.target;if(e.isIntersecting){x.preload='auto';var p=x.play();if(p)p.catch(function(){})}else x.pause()})},{rootMargin:'200px'});v.forEach(function(x){o.observe(x)})})();</script>
 </body>
 </html>
