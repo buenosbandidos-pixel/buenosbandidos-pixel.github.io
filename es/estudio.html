@@ -257,6 +257,30 @@
           <div class="card-k">Cliente · Anuncio</div><h3 class="card-t">Ryhmäteatteri</h3><div class="card-s">Oliver Twist · Teatro, Helsinki</div>
           <div class="frame v"><video data-preview="../assets/video/estudio/preview/oliver_twist.mp4?v=1" controls playsinline preload="none" poster="../assets/video/estudio/oliver_twist.jpg?v=2" title="Oliver Twist · Ryhmäteatteri"><source src="../assets/video/estudio/oliver_twist.mp4?v=2" type="video/mp4"/><track kind="subtitles" src="../assets/video/estudio/oliver_twist.es.vtt" srclang="es" label="Español" default/><track kind="subtitles" src="../assets/video/estudio/oliver_twist.en.vtt" srclang="en" label="English"/></video></div>
         </div>
+        <div class="reel reel-clone" aria-hidden="true">
+          <div class="card-k">Reel</div><h3 class="card-t">Ónix Grill House</h3><div class="card-s">Restaurante</div>
+          <div class="frame v"><video data-preview="../assets/video/estudio/preview/onix_grill_house.mp4?v=1" controls playsinline preload="none" poster="../assets/video/estudio/onix_grill_house.jpg?v=2" title="Ónix Grill House"><source src="../assets/video/estudio/onix_grill_house.mp4?v=2" type="video/mp4"/></video></div>
+        </div>
+        <div class="reel reel-clone" aria-hidden="true">
+          <div class="card-k">Reel</div><h3 class="card-t">Lummin Face</h3><div class="card-s">Cosmética</div>
+          <div class="frame v"><video data-preview="../assets/video/estudio/preview/lummin_face.mp4?v=1" controls playsinline preload="none" poster="../assets/video/estudio/lummin_face.jpg?v=2" title="Lummin Face"><source src="../assets/video/estudio/lummin_face.mp4?v=2" type="video/mp4"/></video></div>
+        </div>
+        <div class="reel reel-clone" aria-hidden="true">
+          <div class="card-k">Reel</div><h3 class="card-t">Axtral</h3><div class="card-s">Perfume · Amuleto Nº7</div>
+          <div class="frame v"><video data-preview="../assets/video/estudio/preview/axtral_amuleto.mp4?v=1" controls playsinline preload="none" poster="../assets/video/estudio/axtral_amuleto.jpg?v=2" title="Axtral Amuleto Nº7"><source src="../assets/video/estudio/axtral_amuleto.mp4?v=2" type="video/mp4"/></video></div>
+        </div>
+        <div class="reel reel-clone" aria-hidden="true">
+          <div class="card-k">Reel</div><h3 class="card-t">Casa Lumbre</h3><div class="card-s">Hotel y café</div>
+          <div class="frame v"><video data-preview="../assets/video/estudio/preview/casa_lumbre.mp4?v=1" controls playsinline preload="none" poster="../assets/video/estudio/casa_lumbre.jpg?v=2" title="Casa Lumbre · Hotel y café"><source src="../assets/video/estudio/casa_lumbre.mp4?v=2" type="video/mp4"/></video></div>
+        </div>
+        <div class="reel reel-clone" aria-hidden="true">
+          <div class="card-k">Cliente · Vídeo explicativo</div><h3 class="card-t">SansOx</h3><div class="card-s">Tecnología del agua</div>
+          <div class="frame v"><button class="vpost" type="button" data-src="https://player.vimeo.com/video/1249313187?h=c718b93b78&amp;dnt=1&amp;badge=0&amp;autopause=0&amp;title=0&amp;byline=0&amp;portrait=0" data-title="SansOx: residuos de medicamentos en el agua" aria-label="Reproducir: SansOx: residuos de medicamentos en el agua" style="background-image:url(../assets/video/estudio/sansox_explicativo.jpg)"><video class="vpost-prev" muted loop playsinline autoplay preload="none" aria-hidden="true" src="../assets/video/estudio/preview/sansox.mp4?v=1"></video></button></div>
+        </div>
+        <div class="reel reel-clone last" aria-hidden="true">
+          <div class="card-k">Cliente · Anuncio</div><h3 class="card-t">Ryhmäteatteri</h3><div class="card-s">Oliver Twist · Teatro, Helsinki</div>
+          <div class="frame v"><video data-preview="../assets/video/estudio/preview/oliver_twist.mp4?v=1" controls playsinline preload="none" poster="../assets/video/estudio/oliver_twist.jpg?v=2" title="Oliver Twist · Ryhmäteatteri"><source src="../assets/video/estudio/oliver_twist.mp4?v=2" type="video/mp4"/><track kind="subtitles" src="../assets/video/estudio/oliver_twist.es.vtt" srclang="es" label="Español" default/><track kind="subtitles" src="../assets/video/estudio/oliver_twist.en.vtt" srclang="en" label="English"/></video></div>
+        </div>
       </div>
     </div>
   </section>
@@ -439,12 +463,15 @@ var f=[].filter.call(document.querySelectorAll('iframe[src*="player.vimeo.com"]'
 if(d.event==='ready')reg(f);
 if(d.event==='ended'){if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();if(f.__vpost){f.replaceWith(f.__vpost)}else{f.contentWindow.postMessage(JSON.stringify({method:'unload'}),'https://player.vimeo.com')}}});
 document.querySelectorAll('iframe[src*="player.vimeo.com"]').forEach(function(f){if(f.src.indexOf('api=1')<0)f.src+=(f.src.indexOf('?')<0?'?':'&')+'api=1'})})();</script>
-<script>/* samplesCarousel: work samples advance automatically like a carousel */(function(){var g=document.querySelector('#trabajos .reel-grid');if(!g)return;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var hold=false,busy=false;function card(){var r=g.querySelector('.reel');return r?r.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||16):300}
+<script>/* samplesCarousel: endless loop, always forward */(function(){var g=document.querySelector('#trabajos .reel-grid');if(!g)return;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var hold=false;function step(){var r=g.querySelector('.reel');return r?r.getBoundingClientRect().width+parseFloat(getComputedStyle(g).columnGap||16):300}
+function setW(){var c=g.querySelector('.reel-clone'),f=g.querySelector('.reel');return c&&f?c.offsetLeft-f.offsetLeft:0}
+function wrap(){var w=setW();if(w&&g.scrollLeft>=w-2){g.style.scrollBehavior='auto';g.scrollLeft-=w;g.offsetHeight;g.style.scrollBehavior=''}}
+g.addEventListener('scroll',function(){clearTimeout(g._w);g._w=setTimeout(wrap,120)},{passive:true});
 g.addEventListener('mouseenter',function(){hold=true});g.addEventListener('mouseleave',function(){hold=false});
 g.addEventListener('touchstart',function(){hold=true;clearTimeout(g._t);g._t=setTimeout(function(){hold=false},6000)},{passive:true});
 g.addEventListener('focusin',function(){hold=true});g.addEventListener('focusout',function(){hold=false});
 function playing(){return [].some.call(g.querySelectorAll('video'),function(v){return !v.paused&&!v.muted})||g.querySelector('iframe')}
-setInterval(function(){if(hold||document.hidden||playing()||window.osPaused)return;var end=g.scrollLeft+g.clientWidth>=g.scrollWidth-8;if(end)g.scrollTo({left:0,behavior:'smooth'});else g.scrollBy({left:card(),behavior:'smooth'})},2600)})();</script>
+setInterval(function(){if(hold||document.hidden||playing()||window.osPaused)return;g.scrollBy({left:step(),behavior:'smooth'})},2600)})();</script>
 </body>
 </html>
