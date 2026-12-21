@@ -82,8 +82,14 @@ for d, _, fs in os.walk(os.path.join(ROOT, 'assets')):
 sm = open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read()
 locs = {urlsplit(u).path.lstrip('/') or 'index.html' for u in re.findall(r'<loc>([^<]+)</loc>', sm)}
 locs = {l + 'index.html' if l.endswith('/') else l for l in locs}
+def noindex(pg):
+    h = open(os.path.join(ROOT, pg), encoding='utf-8').read()
+    return re.search(r'<meta[^>]*name=["\']robots["\'][^>]*noindex', h, re.I) is not None
 for pg in pages:
-    if pg not in locs:
+    if noindex(pg):
+        if pg in locs:
+            errors.append(f'sitemap.xml: noindex-sivu sivukartassa: {pg}')
+    elif pg not in locs:
         errors.append(f'sitemap.xml: sivu puuttuu: {pg}')
 for l in locs:
     if not os.path.isfile(os.path.join(ROOT, l)):
